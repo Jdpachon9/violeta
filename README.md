@@ -101,7 +101,7 @@ Las condiciones de cada seguro son las que dice su póliza.
 | `servidor/` | WhatsApp, Instagram y Messenger |
 | `probar/` | El chat, con los casos frecuentes y las notas que toma la asesora |
 | `index.html`, `estilo.css`, `pagina.js` | La página: qué asegurar, el comparador de cotizaciones y los plazos de un reclamo |
-| `grabado.js` | El grabado de fondo, dibujado con código como los de seguridad de los títulos valores |
+| `grabado.js` | El fondo de la portada: una flor dibujada con código, en líneas finas como la impresión de seguridad de una póliza |
 | `pruebas/` | Las pruebas |
 
 Las tipografías Besley y Libre Franklin se usan bajo la licencia SIL Open Font; los textos están en `fuentes/`.
