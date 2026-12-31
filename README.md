@@ -8,6 +8,8 @@ Violeta es una asesora virtual de seguros para Colombia. Orienta sobre cualquier
 - [Probar el chat](https://jdpachon9.github.io/violeta/probar/)
 - [Política de datos](https://jdpachon9.github.io/violeta/privacidad.html)
 
+[![Portada de Violeta: una póliza de automóviles con las notas de la asesora al margen](imagenes/compartir.jpg)](https://jdpachon9.github.io/violeta/)
+
 ## El problema
 
 Solo el 9,3 % de las viviendas del país tiene un seguro de hogar ([Fasecolda, 2026](https://www.lafm.com.co/economia/colombia-viviendas-seguros-hogar-fasecolda-412690)) y apenas el 12 % de los vehículos cuenta con un seguro voluntario ([Fasecolda, 2026](https://www.fasecolda.com/wp-content/uploads/Comunicado-Ganadores-Premios-Via-2026.pdf)). Quien sí está asegurado suele descubrir qué cubre su póliza el día que la necesita: el terremoto del 10 de agosto de 2026 dejó 92.336 reclamaciones hasta el 25 de septiembre, según el mismo balance.
@@ -33,6 +35,7 @@ flowchart TD
 - **La IA pone la voz.** Un filtro compara lo que redactó con lo que decidieron las reglas y descarta la respuesta si aparece algo nuevo.
 - **Los plazos se calculan.** Los días hábiles descuentan los festivos de Colombia y las cartas salen con la fecha y el artículo que corresponden.
 - **Sigue el hilo.** Una frase corta se interpreta con lo que se venía hablando: después de «mi hijo va a manejar mi carro», «¿y si choca a otro?» no necesita más explicación.
+- **Trata de usted.** Cambia al tuteo solo si la persona lo pide.
 - **Reconoce cuándo no es momento de hablar de seguros.** Ante una crisis emocional, un herido o una muerte, primero atiende a la persona y le indica a dónde llamar.
 
 Violeta no nombra aseguradoras ni inventa precios. El único valor que informa es el del SOAT, porque su tarifa máxima es oficial.
@@ -96,10 +99,12 @@ Las condiciones de cada seguro son las que dice su póliza.
 | `violeta/` | El oficio: temas, preguntas, respuestas, reclamos y cifras |
 | `motor/` | La conversación, compartida con [Warren](https://github.com/Jdpachon9/warren), asesor de finanzas personales |
 | `servidor/` | WhatsApp, Instagram y Messenger |
-| `probar/` | El chat de prueba |
+| `probar/` | El chat, con los casos frecuentes y las notas que toma la asesora |
+| `index.html`, `estilo.css`, `pagina.js` | La página: qué asegurar, el comparador de cotizaciones y los plazos de un reclamo |
+| `grabado.js` | El grabado de fondo, dibujado con código como los de seguridad de los títulos valores |
 | `pruebas/` | Las pruebas |
 
-Las tipografías Overlock y Asap se usan bajo la licencia SIL Open Font; los textos están en `fuentes/`. Las imágenes son modelos 3D propios.
+Las tipografías Besley y Libre Franklin se usan bajo la licencia SIL Open Font; los textos están en `fuentes/`.
 
 La idea del producto es mía: una asesora de seguros por chat que acompaña al contratar, al comparar y al reclamar. Se desarrolló con asistencia de inteligencia artificial, que abarcó el código, las respuestas y el diseño de la página.
 

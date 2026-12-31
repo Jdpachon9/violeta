@@ -2,116 +2,134 @@
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
-<title>Violeta, asesora de seguros</title>
+<title>Violeta, asesora virtual de seguros</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Violeta te dice qué debe llevar tu póliza, compara cotizaciones y te ayuda a reclamar cuando algo pasa. Seguros de carro, moto, vida, casa, salud y empresa.">
-<meta name="theme-color" content="#4f32a6">
-<meta property="og:type" content="website"><meta property="og:locale" content="es_CO"><meta property="og:title" content="Violeta, asesora de seguros"><meta property="og:description" content="Entiende qué te cubre antes de necesitarlo.">
+<meta name="description" content="Violeta le indica qué conviene asegurar, compara sus cotizaciones y prepara su reclamación con los plazos que fija la ley. Seguros de vehículo, vida, hogar, salud y empresa en Colombia.">
+<meta name="theme-color" content="#2a1238">
+<link rel="canonical" href="https://jdpachon9.github.io/violeta/">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_CO"><meta property="og:title" content="Violeta, asesora virtual de seguros"><meta property="og:description" content="Su póliza, en palabras claras."><meta property="og:url" content="https://jdpachon9.github.io/violeta/">
 <meta property="og:image" content="https://jdpachon9.github.io/violeta/imagenes/compartir.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="imagenes/icono.svg" type="image/svg+xml">
-<link rel="preload" href="fuentes/overlock-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fuentes/asap.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/besley.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fuentes/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<svg width="0" height="0" class="aparte" aria-hidden="true" focusable="false">
-  <symbol id="marca" viewBox="0 0 48 48"><path d="M10 3h28a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H23l-10 7v-7h-3a7 7 0 0 1-7-7V10a7 7 0 0 1 7-7z" fill="#fff"/><path d="M10 6h13v14.5H6V10a4 4 0 0 1 4-4z" fill="#f0492f"/><path d="M25 6h13a4 4 0 0 1 4 4v10.5H25z" fill="#ffd84f"/><path d="M6 22.5h17V36H10a4 4 0 0 1-4-4z" fill="#8fd6bd"/><path d="M25 22.5h17V32a4 4 0 0 1-4 4H25z" fill="#f8a9ba"/></symbol>
-</svg>
 <a class="salta" href="#contenido">Ir al contenido</a>
 
-<section class="portada" id="inicio" aria-label="Presentación">
+<div class="portada">
+  <canvas class="portada__grabado" data-grabado="violeta" data-dura="2600" aria-hidden="true"></canvas>
   <header class="barra">
-    <a class="logo" href="#inicio" aria-label="Violeta, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#marca"/></svg><span>Violeta</span></a>
-    <nav aria-label="Secciones"><a href="#colcha">Qué cubre</a><a href="#deducible">El deducible</a><a href="#letra">La letra menuda</a><a href="#pasa">Si pasa algo</a></nav>
-    <a class="boton" data-accion data-wa="Escribirle" href="#escribir">Probar el chat</a>
+    <a class="logo" href="./" aria-label="Violeta, inicio">Violeta</a>
+    <button type="button" class="barra__menu" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Principal"><a href="#asegurar">Qué asegurar</a><a href="#comparar">Comparar</a><a href="#reclamar">Reclamar</a><a href="#respaldo">Respaldo</a></nav>
+    <a class="boton boton--claro" data-chat href="probar/">Consultar</a>
   </header>
-  <div class="dice" id="contenido">
-    <h1>Entiende qué te cubre antes de necesitarlo</h1>
-    <p>Violeta es una asesora de seguros por chat. Te dice qué debe llevar tu póliza, compara cotizaciones y te ayuda a reclamar cuando algo pasa.</p>
-    <div class="casos" role="group" aria-label="Escoge un caso y mira cómo asesora Violeta"></div>
+  <div class="portada__cuerpo" id="contenido">
+    <div class="portada__texto">
+      <h1>Su póliza, en palabras claras</h1>
+      <p class="entrada">Violeta es una asesora virtual de seguros. Le indica qué conviene asegurar, compara sus cotizaciones y prepara su reclamación con los plazos que fija la ley.</p>
+      <form class="consulta" data-consulta>
+        <label for="caso">Cuéntele su caso</label>
+        <div><input id="caso" type="text" placeholder="¿Qué seguro tiene o qué le ocurrió?" autocomplete="off" maxlength="600" enterkeyhint="send"><button type="submit">Consultar</button></div>
+      </form>
+      <p class="nota">Sin costo y sin registro. La conversación ocurre en su navegador.</p>
+    </div>
+    <article class="poliza documento" aria-label="Extracto de una póliza con las notas de Violeta">
+      <header><p><b>Seguro de automóviles</b>Condiciones generales, extracto de ejemplo</p><p>Notas de Violeta</p></header>
+      <div class="clausula"><div><h2>5. Aviso del siniestro</h2><p>El asegurado dará aviso a la compañía dentro de los <mark>tres (3) días hábiles siguientes</mark> a la fecha en que haya conocido el siniestro.</p></div>
+        <aside><p>Si el aviso se retrasa, el pago no se pierde. Solo pueden descontarle el perjuicio que causó la demora.</p><cite>Código de Comercio, artículo 1078</cite></aside></div>
+      <div class="clausula"><div><h2>9. Deducible</h2><p>De cada pérdida parcial se deducirá el diez por ciento (10&nbsp;%) de su valor, <mark>mínimo un (1) salario mínimo mensual legal vigente</mark>.</p></div>
+        <aside><p>En un arreglo de $4.000.000 usted asume <b data-deducible></b>, no $400.000. Pregunte siempre por el mínimo.</p><cite data-salario></cite></aside></div>
+      <div class="clausula"><div><h2>14. Exclusiones</h2><p>La compañía no indemnizará los daños cuando el vehículo se destine a <mark>un uso distinto del declarado en la carátula</mark>.</p></div>
+        <aside><p>Si transporta pasajeros por aplicación, declárelo antes de firmar. Omitirlo puede costarle la indemnización.</p><cite>Código de Comercio, artículos 1058&nbsp;y&nbsp;1060</cite></aside></div>
+    </article>
   </div>
-  <div class="escena"><div class="lienzo"><img class="base" alt="" width="2400" height="1350" decoding="async"><img class="todos" src="imagenes/escena-todo-1400.webp" srcset="imagenes/escena-todo-1400.webp 1400w, imagenes/escena-todo-2400.webp 2400w" sizes="(max-width:999px) 940px, 100vw" width="2400" height="1350" alt="Una casa, una tienda, un carro, una moto y una mecedora, cada uno arropado con una colcha de retazos" fetchpriority="high"></div></div>
-  <div class="telefono" id="telefono">
-    <div class="tapa"><svg class="cara" viewBox="0 0 48 48" aria-hidden="true"><use href="#marca"/></svg><p><b>Violeta</b><span>Asesora virtual</span></p><button type="button" class="saltar">Ver completa</button></div>
-    <div class="hilo" tabindex="0" role="log" aria-label="Conversación"><noscript><p class="el">Para ver las conversaciones de muestra, activa JavaScript.</p></noscript></div>
-    <div class="sugiere" role="group" aria-label="Respuestas rápidas" hidden></div>
-    <form class="caja"><div><input type="text" aria-label="Escríbele a Violeta" placeholder="Escríbele aquí" autocomplete="off" maxlength="600" enterkeyhint="send"><span class="escribe" aria-hidden="true"></span></div><button aria-label="Enviar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6m-6 5.5 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
-  </div>
-</section>
+</div>
 
 <main>
-<section class="colcha" id="colcha">
+<section class="asegurar" id="asegurar">
   <div class="ancho">
-    <div class="abre"><h2>Una póliza es una colcha: tapa lo que le cosas</h2><p>Quita un retazo y mira qué queda al descubierto. Violeta empieza por los que no podrías pagar de tu bolsillo.</p></div>
-    <div class="dos">
-      <div class="tela" role="group" aria-label="Coberturas: toca un retazo para ponerlo o quitarlo"></div>
-      <div class="sustos"><ul aria-live="polite"></ul><p class="suma"></p></div>
-    </div>
+    <div class="abre"><h2>Primero se asegura lo que no podría reponer</h2><p>Un seguro existe para las pérdidas que comprometen el patrimonio. Lo demás puede asumirlo usted, y la póliza cuesta menos.</p></div>
+    <div class="opciones" role="group" aria-label="Qué quiere asegurar"></div>
+    <div class="niveles" aria-live="polite"></div>
   </div>
 </section>
 
-<section class="deducible" id="deducible">
+<section class="comparar fondo" id="comparar">
   <div class="ancho">
-    <div class="abre"><h2>Cuánto pones tú en cada golpe</h2><p>El deducible es tu parte del arreglo. Muévelo y verás por qué un golpe pequeño casi nunca lo paga la aseguradora.</p></div>
-    <div class="tira" aria-hidden="true"><div class="tuya"><b></b><span>Pones tú</span></div><div class="suya"><b></b><span>Pone la aseguradora</span></div></div>
-    <div class="mandos">
-      <label class="precio" for="arreglo"><span>El arreglo cuesta</span><output id="cuesta" for="arreglo"></output></label>
-      <input type="range" id="arreglo" min="500000" max="12000000" step="100000" value="4000000">
-      <div class="opciones" role="group" aria-label="Deducible de la póliza"></div>
-    </div>
-    <div class="dicho"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#marca"/></svg><p aria-live="polite"></p></div>
-  </div>
-</section>
-
-<section class="letra" id="letra">
-  <div class="ancho">
-    <div class="abre"><h2>La letra menuda, en palabras de todos los días</h2><p>Toca lo que está cosido con hilo rojo. Así se lee una cláusula con Violeta al lado.</p></div>
-    <div class="dos">
-      <div class="hoja"><p class="titulo">Pérdida parcial por daños</p><p class="clausula"></p><p class="nota">Cláusula de ejemplo, redactada como las de cualquier póliza de automóviles.</p></div>
-      <div class="traduce" aria-live="polite"></div>
-    </div>
-  </div>
-</section>
-
-<section class="pasa" id="pasa">
-  <div class="ancho">
-    <div class="abre"><h2>Si pasa algo, hay fechas que cuidar</h2><p>Violeta te dice qué hacer ese mismo día, cuenta los días hábiles y te deja escrita la carta.</p><div class="cual" role="group" aria-label="Qué pasó"></div></div>
-    <div class="dos">
-      <ol class="fechas"></ol>
-      <div class="papel" role="img" aria-label="La carta que Violeta deja escrita"><p></p></div>
-    </div>
-  </div>
-</section>
-
-<section class="funciona" id="funciona">
-  <div class="ancho">
-    <h2>Así te atiende</h2>
-    <ol class="pasos">
-      <li><i class="retazo"><b>1</b></i><h3>Le cuentas con tus palabras</h3><p>Qué tienes, qué te preocupa o qué te pasó. No hay formularios.</p></li>
-      <li><i class="retazo"><b>2</b></i><h3>Pregunta de a una cosa</h3><p>Pocas preguntas y en orden. Si no sabes una respuesta, te ayuda a calcularla.</p></li>
-      <li><i class="retazo"><b>3</b></i><h3>Te dice qué te conviene</h3><p>Qué debe llevar la póliza, en qué no vale la pena gastar y qué casi nadie revisa.</p></li>
-      <li><i class="retazo"><b>4</b></i><h3>Compara y reclama contigo</h3><p>Le pegas las cotizaciones y te dice cuál escogería. Si la aseguradora falla, te escribe la carta.</p></li>
-    </ol>
-    <div class="dudas">
-      <h2>Antes de escribirle</h2>
-      <div>
-        <details><summary>¿Violeta vende seguros?</summary><p>No expide pólizas ni recibe pagos. Te dice qué buscar y te deja listo el mensaje para pedir cotizaciones iguales.<span data-equipo hidden> Si quieres que alguien las pida por ti, te pasa con una persona del equipo.</span></p></details>
-        <details><summary>¿Cuánto cuesta un seguro?</summary><p>Eso lo define cada aseguradora según tu ciudad, tu edad y lo que asegures. Violeta no inventa precios. El único que sí te dice es el del SOAT, porque su tarifa máxima es oficial.</p></details>
-        <details><summary>¿Qué aseguradora recomienda?</summary><p>Ninguna por su nombre. Te enseña a compararlas con las mismas condiciones y te dice cuál cotización te conviene y por qué.</p></details>
-        <details><summary>¿De dónde salen los plazos?</summary><p>Del Código de Comercio y de las normas de la Superintendencia Financiera. Los días hábiles se cuentan con los festivos de Colombia.</p></details>
-        <details><summary>¿Qué hace con lo que le escribo?</summary><p>Lo usa para poder seguir la conversación. No pide cédula, claves ni datos de tarjetas. Si escribes «borrar mis datos», lo elimina en el momento. Los detalles están en la <a href="privacidad.html">política de datos</a>.</p></details>
-        <details><summary>¿Es una persona?</summary><p>No. Es una asesora virtual, preparada con lo que pregunta un buen asesor de seguros.<span data-equipo hidden> Si prefieres hablar con alguien, se lo pides.</span></p></details>
+    <div class="abre"><h2>La póliza más barata no siempre cuesta menos</h2><p>El precio es la primera parte. La segunda es el deducible, y aparece el día del accidente. Cambie las cifras por las de sus cotizaciones.</p></div>
+    <div class="comparador">
+      <form class="cotizaciones" onsubmit="return false">
+        <table><thead><tr><td></td><th scope="col"><i class="clave clave--a"></i>Cotización A</th><th scope="col"><i class="clave clave--b"></i>Cotización B</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Precio al año</th><td><input id="pa" inputmode="numeric" aria-label="Precio al año de la cotización A" value="2.450.000"></td><td><input id="pb" inputmode="numeric" aria-label="Precio al año de la cotización B" value="2.100.000"></td></tr>
+            <tr><th scope="row">Deducible</th><td><span class="unidad"><input id="da" inputmode="numeric" aria-label="Porcentaje de deducible de la cotización A" value="10"><i>%</i></span></td><td><span class="unidad"><input id="db" inputmode="numeric" aria-label="Porcentaje de deducible de la cotización B" value="20"><i>%</i></span></td></tr>
+            <tr><th scope="row">Mínimo</th><td><span class="unidad"><input id="ma" inputmode="numeric" aria-label="Deducible mínimo de la cotización A, en salarios mínimos" value="1"><i>SMMLV</i></span></td><td><span class="unidad"><input id="mb" inputmode="numeric" aria-label="Deducible mínimo de la cotización B, en salarios mínimos" value="2"><i>SMMLV</i></span></td></tr>
+          </tbody></table>
+        <p class="nota" id="smmlv"></p>
+      </form>
+      <div class="grafica">
+        <div class="grafica__lienzo"></div>
+        <label class="dano" for="dano"><span>Valor del daño</span><output id="valordano" for="dano"></output></label>
+        <input type="range" id="dano" min="0" max="12000000" step="100000" value="4000000">
       </div>
+      <p class="conclusion" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="reclamar" id="reclamar">
+  <div class="ancho">
+    <div class="abre"><h2>Un reclamo se gana con fechas y por escrito</h2><p>Indique qué ocurrió. Violeta cuenta los días hábiles con los festivos de Colombia y redacta la carta para la aseguradora.</p></div>
+    <div class="opciones" role="group" aria-label="Qué ocurrió"></div>
+    <div class="expediente">
+      <ol class="plazos" aria-live="polite"></ol>
+      <div class="carta"><div class="carta__cabeza"><p>Carta para la aseguradora</p><button type="button" id="copiar">Copiar</button></div><p class="carta__texto"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="respaldo fondo" id="respaldo">
+  <div class="ancho">
+    <div class="abre"><h2>Cada respuesta tiene un respaldo</h2><p>Las recomendaciones siguen reglas escritas, que se pueden revisar, y citan la norma en la que se apoyan.</p></div>
+    <div class="respaldo__dos">
+      <table class="normas"><caption>Normas que consulta</caption><tbody>
+        <tr><th scope="row">Aviso, pago, objeciones y prescripción</th><td>Código de Comercio, artículos 1075 a 1081</td></tr>
+        <tr><th scope="row">Declaración y cambios del riesgo</th><td>Código de Comercio, artículos 1058 y 1060</td></tr>
+        <tr><th scope="row">Tarifa del SOAT 2027</th><td>Circular Externa 013 de 2026, Superintendencia Financiera</td></tr>
+        <tr><th scope="row">Coberturas del SOAT</th><td>Decretos 780 de 2016 y 2497 de 2022</td></tr>
+        <tr><th scope="row">Salario mínimo 2027</th><td>Decreto 1985 de 2026</td></tr>
+        <tr><th scope="row">Reclamos ante la aseguradora</th><td>Defensor del Consumidor Financiero y Superintendencia Financiera</td></tr>
+      </tbody></table>
+      <div class="limites">
+        <h3>Lo que Violeta no hace</h3>
+        <ul><li>No expide pólizas ni recibe pagos.</li><li>No recomienda aseguradoras por su nombre.</li><li>No estima precios: los define cada aseguradora.</li><li>No pide su cédula, sus claves ni los datos de sus tarjetas.</li></ul>
+      </div>
+      <div class="autor"><img src="imagenes/juan-david-pachon.webp" width="176" height="176" alt="Juan David Pachón Moya" loading="lazy"><p><b>Juan David Pachón Moya</b>Ingeniero industrial. Diseñó a Violeta y sus reglas de respuesta. <a href="https://juandavidpachonmoya.com/">Conocer su trabajo</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dudas" id="preguntas">
+  <div class="ancho">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+      <details><summary>¿Violeta es una persona?</summary><p>No. Es una asesora virtual que hace las preguntas de un buen asesor de seguros y responde con reglas escritas.<span data-canal hidden> Si prefiere hablar con alguien, puede pedirlo en la conversación.</span></p></details>
+      <details><summary>¿Qué seguros conoce?</summary><p>Vehículo, SOAT, vida, hogar, salud, exequias, viaje, mascotas, arrendamiento, empresa y pólizas de cumplimiento.</p></details>
+      <details><summary>¿Cuánto cuesta un seguro?</summary><p>Lo define cada aseguradora según la ciudad, la edad y el bien asegurado. El único valor que Violeta informa es el del SOAT, porque su tarifa máxima es oficial.</p></details>
+      <details><summary>¿Qué ocurre con lo que escribo?</summary><p>En esta página, nada sale de su navegador. Si escribe «borrar mis datos», la conversación se elimina en el momento. El detalle está en la <a href="privacidad.html">política de datos</a>.</p></details>
+      <details><summary>¿Reemplaza a un abogado o a un corredor de seguros?</summary><p>No. Orienta, explica y prepara documentos. Si el caso exige representación, le indica ante quién acudir.</p></details>
     </div>
   </div>
 </section>
 </main>
 
-<div class="cierre" id="escribir">
-  <div class="todo"><img src="imagenes/escena-todo-1400.webp" srcset="imagenes/escena-todo-1400.webp 1400w, imagenes/escena-todo-2400.webp 2400w" sizes="(max-width:999px) 1000px, 100vw" width="2400" height="1350" alt="" loading="lazy"></div>
-  <div class="ancho"><h2>¿Qué quieres dejar arropado?</h2><p>Carro, moto, casa, salud, vida, viaje, mascota o negocio.</p><p class="van"><a class="boton grande" data-accion data-wa="Escribirle por WhatsApp" href="probar/">Probar el chat</a><a class="otro" data-probar href="probar/">Probarla aquí en la página</a></p><p class="otros" data-otros hidden></p><p class="pronto" data-pronto>Muy pronto atenderá por WhatsApp, Instagram y Messenger.</p></div>
+<div class="cierre">
+  <canvas class="cierre__grabado" data-grabado="violeta" aria-hidden="true"></canvas>
+  <div class="ancho"><h2>Consulte antes de firmar, y también antes de aceptar un «no»</h2><p><a class="boton boton--claro" data-chat href="probar/">Consultar a Violeta</a><a class="boton boton--linea" data-whatsapp="Hola, Violeta. Quisiera una orientación sobre un seguro." hidden href="#">Escribir por WhatsApp</a></p><p class="nota" data-otros hidden></p><p class="nota" data-sincanal>Próximamente también por WhatsApp, Instagram y Messenger.</p></div>
 </div>
-<footer class="pie"><div class="ancho"><p>Violeta orienta y explica. No es una aseguradora, y las condiciones de cada seguro son las que dice su póliza.</p><a href="privacidad.html">Política de datos</a></div></footer>
-<script src="contacto.js"></script><script src="motor/texto.js"></script><script src="motor/fechas.js"></script><script src="violeta/cifras.js"></script>
-<script src="datos/muestras.js"></script><script src="datos/cartas.js"></script><script src="telefono.js"></script><script src="chat.js"></script><script src="pagina.js"></script>
+<footer class="pie"><div class="ancho"><p>Violeta orienta y explica. No es una aseguradora ni una intermediaria de seguros. Las condiciones de cada seguro son las que establece su póliza.</p><p><a href="privacidad.html">Política de datos</a><a href="https://jdpachon9.github.io/warren/">Warren, asesor de finanzas personales</a></p></div></footer>
+<script src="contacto.js"></script><script src="motor/texto.js"></script><script src="motor/fechas.js"></script><script src="violeta/cifras.js"></script><script src="datos/cartas.js"></script>
+<script src="base.js"></script><script src="grabado.js"></script><script src="pagina.js"></script>
 </body>
 </html>

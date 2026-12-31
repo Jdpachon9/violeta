@@ -2,31 +2,32 @@
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
-<title>Probar a Violeta</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#4f32a6">
+<title>Consulta con Violeta</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Consulte a Violeta sobre seguros de vehículo, vida, hogar, salud o empresa. Sin costo y sin registro.">
+<meta name="theme-color" content="#2a1238">
 <link rel="icon" href="../imagenes/icono.svg" type="image/svg+xml">
-<link rel="preload" href="../fuentes/overlock-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fuentes/besley.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fuentes/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="probar.css">
 </head>
-<body class="prueba">
-<svg width="0" height="0" class="aparte" aria-hidden="true" focusable="false"><symbol id="marca" viewBox="0 0 48 48"><path d="M10 3h28a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H23l-10 7v-7h-3a7 7 0 0 1-7-7V10a7 7 0 0 1 7-7z" fill="#fff"/><path d="M10 6h13v14.5H6V10a4 4 0 0 1 4-4z" fill="#f0492f"/><path d="M25 6h13a4 4 0 0 1 4 4v10.5H25z" fill="#ffd84f"/><path d="M6 22.5h17V36H10a4 4 0 0 1-4-4z" fill="#8fd6bd"/><path d="M25 22.5h17V32a4 4 0 0 1-4 4H25z" fill="#f8a9ba"/></symbol></svg>
-<main>
-  <section class="guia">
-    <h1>Prueba cómo asesora Violeta</h1>
-    <p>Es la misma que atenderá por WhatsApp, Instagram y Messenger. Háblale como le escribirías a una asesora de confianza.</p>
-    <div class="lado"></div>
-  </section>
-  <section class="telefono" aria-label="Chat con Violeta">
-    <div class="tapa"><svg class="cara" viewBox="0 0 48 48" aria-hidden="true"><use href="#marca"/></svg><p><b>Violeta</b><span>Asesora virtual</span></p><button type="button" class="saltar ver" aria-expanded="false">Casos</button><button type="button" class="saltar nuevo">Empezar de nuevo</button></div>
-    <div class="hilo" role="log" aria-live="polite" tabindex="0"></div>
-    <div class="panel" hidden></div>
-    <div class="sugiere" role="group" aria-label="Respuestas rápidas" hidden></div>
-    <form class="caja"><div><input type="text" aria-label="Tu mensaje" placeholder="Escribe un mensaje" autocomplete="off" maxlength="700" enterkeyhint="send"></div><button aria-label="Enviar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6m-6 5.5 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
-  </section>
+<body class="mesa">
+<aside class="lado">
+  <a class="logo" href="../">Violeta</a>
+  <h1>¿Qué seguro tiene o qué le ocurrió?</h1>
+  <p>Escriba con sus palabras. Violeta le hará las preguntas necesarias, una a la vez.</p>
+  <div class="casos"><h2>Casos frecuentes</h2></div>
+  <p class="nota">La conversación ocurre en su navegador. No escriba claves ni números de tarjeta.</p>
+</aside>
+<main class="charla" aria-label="Conversación con Violeta">
+  <header class="quien"><a class="sello" href="../" aria-label="Violeta, volver a la página"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#4b1d6b"/><circle cx="24" cy="24" r="20.6" fill="none" stroke="#fff" stroke-opacity=".62" stroke-width=".9"/><path d="M25.46 28.27Q25.24 28.8 25.08 28.99Q24.93 29.18 24.79 29.08Q24.66 28.98 24.5 28.64Q24.35 28.29 24.13 27.74L19.93 17.25Q19.81 16.93 19.88 16.79Q19.95 16.66 20.43 16.66H21.81Q22.19 16.66 22.28 16.56Q22.38 16.46 22.38 16.08V15.33Q22.38 14.98 22.3 14.87Q22.23 14.75 21.9 14.75H13.77Q13.43 14.75 13.34 14.83Q13.24 14.92 13.24 15.26V16.12Q13.24 16.43 13.31 16.55Q13.38 16.66 13.69 16.66H15.45Q15.87 16.66 15.96 16.73Q16.06 16.8 16.17 17.08L22.75 32.73Q22.88 33.03 23.03 33.14Q23.19 33.25 23.64 33.25H24.8Q25.1 33.25 25.24 33.18Q25.37 33.12 25.45 32.98Q25.52 32.85 25.59 32.66L32.09 17.21Q32.21 16.93 32.34 16.79Q32.48 16.66 32.91 16.66H34.36Q34.62 16.66 34.69 16.56Q34.76 16.45 34.76 16.21V15.27Q34.76 14.95 34.67 14.85Q34.58 14.75 34.28 14.75H28.06Q27.77 14.75 27.7 14.85Q27.63 14.94 27.63 15.24V16.24Q27.63 16.52 27.72 16.59Q27.81 16.66 28.11 16.66H29.51Q30.01 16.66 30.11 16.76Q30.21 16.86 30.07 17.2Z" fill="#fff"/></svg></a><p><b>Violeta</b><span>Asesora virtual de seguros</span></p><button type="button" class="ver" aria-expanded="false" aria-controls="panel">Casos<span> y notas</span></button><button type="button" class="nueva">Nueva consulta</button></header>
+  <div class="hilo" role="log" aria-live="polite" tabindex="0"></div>
+  <div class="panel" id="panel" hidden><div class="casos"><h2>Casos frecuentes</h2></div><div class="notas"><h2>Notas del caso</h2><p class="vacio">Aquí queda lo que Violeta entiende de su caso. Si algo no corresponde, corríjalo en la conversación.</p><ul></ul></div><button type="button" class="nueva">Nueva consulta</button></div>
+  <div class="pie-charla"><div class="sugiere" role="group" aria-label="Respuestas sugeridas" hidden></div>
+  <form class="caja"><input type="text" aria-label="Su mensaje" placeholder="Escriba su mensaje" autocomplete="off" maxlength="700" enterkeyhint="send"><button>Enviar</button></form></div>
 </main>
+<aside class="margen"><div class="notas"><h2>Notas del caso</h2><p class="vacio">Aquí queda lo que Violeta entiende de su caso. Si algo no corresponde, corríjalo en la conversación.</p><ul></ul></div></aside>
 <script src="../motor/texto.js"></script><script src="../motor/fechas.js"></script><script src="../motor/trato.js"></script><script src="../motor/usted.js"></script><script src="../motor/charla.js"></script><script src="../violeta/cifras.js"></script><script src="../violeta/saber.js"></script><script src="../violeta/temas.js"></script><script src="../violeta/temas2.js"></script><script src="../violeta/siniestros.js"></script><script src="../violeta/violeta.js"></script><script src="../motor/voz.js"></script>
-<script>window.PRUEBA = {"asistente": "Violeta", "oficio": "Asesora virtual", "otro": {"nombre": "Warren", "url": "https://jdpachon9.github.io/warren/probar/"}, "casos": ["Quiero todo riesgo para mi carro, pero no sé qué pedir", "Me acaban de chocar y no sé qué hacer", "La aseguradora no me quiere pagar porque avisé tarde", "Vivo en arriendo, ¿para qué quiero un seguro?", "¿Me conviene la medicina prepagada o el plan complementario?", "Compara: una me cobra 2.450.000 con deducible del 10 % y la otra 2.100.000 con 20 %"]};</script>
-<script src="../contacto.js"></script><script src="../telefono.js"></script><script src="../chat.js"></script><script src="../probar.js"></script>
+<script>window.PRUEBA = {"asistente": "Violeta", "oficio": "Asesora virtual de seguros", "corto": "Asesora virtual de seguros", "otro": {"nombre": "Warren", "url": "https://jdpachon9.github.io/warren/probar/"}, "casos": ["Quiero asegurar mi carro y no sé qué pedir", "Me acaban de chocar", "La aseguradora no me quiere pagar porque avisé tarde", "Vivo en arriendo, ¿para qué me sirve un seguro?", "Compare: una cobra 2.450.000 con deducible del 10 % y la otra 2.100.000 con 20 %", "¿Me conviene la medicina prepagada o el plan complementario?"]};</script>
+<script src="../contacto.js"></script><script src="../base.js"></script><script src="../chat.js"></script><script src="../probar.js"></script>
 </body>
 </html>
