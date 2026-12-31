@@ -34,6 +34,7 @@ flowchart TD
 - **Las reglas deciden.** Qué cobertura conviene, qué plazo corre y qué artículo aplica está escrito en código que se puede auditar. Sin conexión a la IA, Violeta sigue atendiendo.
 - **La IA pone la voz.** Un filtro compara lo que redactó con lo que decidieron las reglas y descarta la respuesta si aparece algo nuevo.
 - **Los plazos se calculan.** Los días hábiles descuentan los festivos de Colombia y las cartas salen con la fecha y el artículo que corresponden.
+- **El riesgo se estima con un modelo.** Con seis datos calcula la probabilidad de que un conductor tenga un siniestro en un año y muestra qué la sube o la baja. Usa los factores del modelo explicable de [siniestralidad-seguros](https://github.com/Jdpachon9/siniestralidad-seguros), entrenado con 677.991 pólizas de autos de Francia, y aclara que no sirve para estimar un precio en Colombia.
 - **Sigue el hilo.** Una frase corta se interpreta con lo que se venía hablando: después de «mi hijo va a manejar mi carro», «¿y si choca a otro?» no necesita más explicación.
 - **Trata de usted.** Cambia al tuteo solo si la persona lo pide.
 - **Reconoce cuándo no es momento de hablar de seguros.** Ante una crisis emocional, un herido o una muerte, primero atiende a la persona y le indica a dónde llamar.
@@ -48,6 +49,7 @@ Violeta no nombra aseguradoras ni inventa precios. El único valor que informa e
 | UVT 2027 | Resolución DIAN 000045 de 2026 |
 | Tarifas del SOAT 2027 | Circular Externa 013 de 2026, Superintendencia Financiera |
 | Topes de cobertura del SOAT | Decretos 780 de 2016 y 2497 de 2022 |
+| Factores de riesgo de un conductor | Modelo de [siniestralidad-seguros](https://github.com/Jdpachon9/siniestralidad-seguros), con pólizas públicas de Francia |
 | Avisos, pagos, objeciones y prescripción | Código de Comercio, artículos 1058, 1060, 1068, 1071, 1075, 1077, 1078, 1080, 1081 y 1133 |
 
 Las cifras que cambian cada año están en un solo archivo: [`violeta/cifras.js`](violeta/cifras.js).

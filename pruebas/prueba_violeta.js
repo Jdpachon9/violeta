@@ -51,7 +51,16 @@ siniestro|atropellé a un señor en la moto
 siniestro|falleció mi papá el jueves
 siniestro|mi perro mordió a un vecino
 siniestro|el temblor me agrietó la casa
-siniestro|me pasó algo`.split('\n').map(l => l.split('|'));
+siniestro|me pasó algo
+riesgo|qué probabilidad tengo de chocar
+riesgo|cuál es la probabilidad de tener un accidente
+riesgo|qué tan probable es que me choquen
+riesgo|calcular mi riesgo
+riesgo|quiero calcular mi riesgo al conducir
+riesgo|cuál es mi riesgo como conductor
+riesgo|qué riesgo tengo de chocar
+riesgo|qué tan riesgoso soy manejando
+riesgo|calculadora de riesgo`.split('\n').map(l => l.split('|'));
 for (const [k, m] of RUTA) { const {st} = corre([m]); if (st.tema === k || st.ofrece === k) bien++; else falla(m, `fue a ${st.tema || 'ninguno'} y debía ir a ${k}`); }
 
 /* 2. Preguntas de conocimiento */
@@ -89,7 +98,10 @@ intermediarios|diferencia entre agente y corredor
 confiable|cual es la mejor aseguradora
 celular|vale la pena asegurar el celular?
 historial|si reclamo me sube la prima?
-precio|cuanto cuesta un seguro todo riesgo`.split('\n').map(l => l.split('|'));
+precio|cuanto cuesta un seguro todo riesgo
+bonificacion|me bajan el precio si no reclamo?
+salariominimo|cual es el salario minimo
+salariominimo|cuanto es la uvt`.split('\n').map(l => l.split('|'));
 for (const [id, m] of SABE) { const {st, texto} = corre([m]); if (st.yo.saber === id) bien++; else falla(m, `respondió ${st.yo.saber || '(' + st.tema + ')'} y debía ser ${id}: ${texto.slice(0, 120)}`); }
 
 /* 3. Conversaciones completas: [mensajes, lo que debe aparecer al final, lo que no] */
@@ -109,6 +121,10 @@ const ENTERAS = [
   [['mi mamá se cayó en el supermercado', 'se partió la cadera', 'el supermercado dice que no fue culpa de ellos', 'qué puedo hacer'], /la vea un médico[\s\S]*sí vale la pena reclamar[\s\S]*video de las cámaras/, /no te entendí|quiero suponer|En un negocio/], [['quiero asegurar mi carro', 'soltero sin hijos'], /Lo tengo en cuenta/]
 ];
 const CHARLAS = [
+  /* La probabilidad de tener un siniestro: seis preguntas, el resultado y lo que cambia al mover un dato */
+  [['qué probabilidad tengo de chocar', '22', 'tuve uno hace poco', 'bogotá', '2021', '1.600 cc', 'gasolina'], /33 tendrían un siniestro[\s\S]*promedio del modelo es 7[\s\S]*multiplica por 7,7[\s\S]*pólizas de Francia[\s\S]*conviene a tu carro/],
+  [['calcular mi riesgo', '48', 'más de 13 años', 'un municipio', '2018', 'no sé', 'gasolina'], /De cada 100 conductores con tu perfil, 5 tendrían/, /undefined|NaN/], [['calcular mi riesgo', '35', 'nunca he chocado'], /Lo tomo como 17 años con seguro[\s\S]*usas más el carro/], [['calcular mi riesgo', '35', 'hace 3 meses me chocaron'], /no cuenta, porque la culpa fue de la otra persona[\s\S]*años llevas/, /herido/],
+  [['calcular mi riesgo', '35', 'me acaban de chocar'], /herido/], [['calcular mi riesgo', '35', '5 años', 'ibagué', '2019', '1600', 'corriente', '¿y si viviera en bogotá?'], /Serían \d+ de cada 100\. Antes eran \d+\.[\s\S]*27 %/], [['calcular mi riesgo', '35', '5 años', 'ibagué', '2019', '1600', 'corriente', 'sí, miremos'], /En cuánto está hoy/, /de qué año/],
   [['hola', 'Ana', 'el carro', 'spark 2011', '18 millones', 'uso personal', 'sí podría'], /responsabilidad civil, sin todo riesgo/, /p[eé]rdida parcial y/],
   [['quiero todo riesgo', 'kia picanto 2022', '55 millones', 'hago uber', 'sí lo debo', 'no', 'un millón'], /por aplicación|transporte de pasajeros/],
   [['la moto', 'una boxer de 6 millones', 'solo para transportarme', 'si podria', 'no'], /no pagaría por cubrir la moto/],
@@ -153,6 +169,9 @@ for (const [ms, si, no] of ENTERAS) { const todo = ms.map((_, i) => corre(ms.sli
 /* En la página web no hay nadie más atendiendo: no se puede prometer un relevo */
 for (const [ms] of ENTERAS.concat(CHARLAS, [[['no sirves para nada', 'inútil', 'eres un inútil']], [['quiero hablar con una persona']], [['asdf qwer', 'zxcv asdf', 'qwer zxcv', 'poiu lkjh']], [['me quiero morir', 'necesito hablar con alguien']]])) { let st = A.nuevo(), ahora = Date.UTC(2027, 0, 13, 15); for (const m of ms) { const r = A.responder(st, m, {ahora, equipo: false}); st = r.estado; ahora += 6e4; const todo = r.respuestas.filter(x => !x.literal).map(x => x.texto).concat(r.chips).join('\n'); if (/persona del equipo|te paso con|le aviso a una|ya le aviso|hablar con una persona/i.test(todo) || r.acciones.some(a => a.a === 'persona')) falla(ms.join(' › '), `ofrece una persona que no hay: ${todo.slice(0, 300)}`); else if (!todo.trim()) falla(ms.join(' › '), 'se quedó sin respuesta'); else bien++; } }
 for (const [ms, si, no] of CHARLAS) { const {texto} = corre(ms); if (!si.test(texto)) falla(ms.join(' › '), `esperaba ${si} y dijo: ${texto.slice(0, 260).replace(/\n/g, ' ⏎ ')}`); else if (no && no.test(texto)) falla(ms.join(' › '), `no debía decir ${no}`); else bien++; }
+
+/* El cálculo del riesgo, contra sesenta perfiles resueltos con la calculadora en Python del modelo original, para 2027 */
+const Ri = require('../violeta/riesgo.js'); for (const [edad, limpio, circula, modelo, cc, combustible, f] of [[59, 26, 'rural', 1999, 2500, 'gasolina', 0.032858], [64, 2, 'rural', 2027, 1000, 'gasolina', 0.086166], [26, 26, 'rural', 2005, 1300, 'diesel', 0.020954], [46, 'reciente', 'rural', 2027, 1000, 'diesel', 0.32626], [35, 18, 'rural', 2008, 2500, 'gasolina', 0.023591], [41, 17, 'rural', 1996, 1600, 'diesel', 0.037661], [90, 24, 'grande', 1993, 1600, 'diesel', 0.055892], [76, 22, 'municipio', 2013, 1800, 'gasolina', 0.04673], [28, 23, 'intermedia', 2026, 1800, 'diesel', 0.039395], [27, 4, 'intermedia', 1997, 2500, 'gasolina', 0.07119], [71, 22, 'intermedia', 1992, 1300, 'diesel', 0.04834], [81, 30, 'rural', 2027, 3000, 'gasolina', 0.042827], [26, 22, 'intermedia', 1993, 1800, 'diesel', 0.030663], [62, 'reciente', 'municipio', 1991, 3000, 'diesel', 0.37258], [25, 12, 'municipio', 2003, 1800, 'gasolina', 0.056909], [81, 17, 'grande', 1995, 1400, 'diesel', 0.055892], [35, 21, 'intermedia', 2017, 1800, 'diesel', 0.051136], [47, 7, 'municipio', 1999, 1300, 'gasolina', 0.093627], [19, 'reciente', 'intermedia', 2021, 1400, 'diesel', 0.714258], [86, 14, 'rural', 2013, 2000, 'gasolina', 0.041348], [89, 3, 'grande', 2015, 2500, 'diesel', 0.192656], [69, 'reciente', 'municipio', 1993, 1600, 'gasolina', 0.271722], [61, 'reciente', 'municipio', 1993, 1300, 'gasolina', 0.257456], [64, 4, 'grande', 1991, 1300, 'gasolina', 0.109936], [62, 27, 'rural', 2013, 3000, 'gasolina', 0.042806], [77, 'reciente', 'rural', 2020, 3000, 'diesel', 0.458456], [61, 6, 'rural', 2006, 3000, 'gasolina', 0.088436], [85, 20, 'intermedia', 2013, 1400, 'gasolina', 0.054006], [51, 24, 'intermedia', 2023, 2000, 'gasolina', 0.061163], [87, 25, 'municipio', 2022, 2000, 'gasolina', 0.053124], [69, 'reciente', 'intermedia', 2004, 1600, 'diesel', 0.371904], [21, 22, 'municipio', 2007, 3000, 'diesel', 0.039727], [62, 'reciente', 'rural', 2018, 2000, 'diesel', 0.399023], [78, 19, 'grande', 2002, 2000, 'gasolina', 0.050101], [18, 29, 'rural', 2020, 2000, 'gasolina', 0.060129], [43, 2, 'intermedia', 2020, 1400, 'diesel', 0.189529], [68, 5, 'municipio', 2019, 2500, 'gasolina', 0.136332], [21, 21, 'grande', 1999, 3000, 'gasolina', 0.042471], [37, 25, 'rural', 2025, 1400, 'gasolina', 0.02855], [31, 26, 'municipio', 2023, 1400, 'diesel', 0.042389], [21, 24, 'municipio', 2006, 1600, 'diesel', 0.034313], [51, 29, 'rural', 2024, 2500, 'gasolina', 0.044111], [76, 16, 'municipio', 2027, 2500, 'gasolina', 0.047113], [74, 4, 'municipio', 2001, 1000, 'gasolina', 0.091474], [33, 25, 'grande', 2025, 1000, 'diesel', 0.048664], [89, 1, 'intermedia', 1993, 1600, 'gasolina', 0.111574], [82, 10, 'grande', 2018, 1000, 'gasolina', 0.123083], [82, 16, 'grande', 2022, 1600, 'diesel', 0.075034], [79, 26, 'municipio', 2022, 1600, 'diesel', 0.059264], [71, 2, 'intermedia', 1997, 2500, 'diesel', 0.140277], [72, 28, 'rural', 1994, 1600, 'diesel', 0.036795], [64, 7, 'grande', 1999, 1800, 'gasolina', 0.116027], [30, 5, 'municipio', 2015, 3000, 'gasolina', 0.084221], [83, 11, 'municipio', 2015, 2000, 'diesel', 0.115399], [64, 'reciente', 'grande', 1991, 2000, 'diesel', 0.432529], [60, 29, 'rural', 2023, 1800, 'gasolina', 0.041552], [31, 28, 'rural', 1995, 1800, 'diesel', 0.026318], [52, 4, 'grande', 1998, 2500, 'diesel', 0.153095], [83, 'reciente', 'rural', 2026, 3000, 'diesel', 0.420313], [41, 'reciente', 'rural', 2017, 1300, 'diesel', 0.384016]]) vale(Math.abs(Ri.calcula({edad, limpio, circula, modelo, cc, combustible}, 2027).f - f) < 1e-5, `riesgo a los ${edad} años`, 'no coincide con el modelo original');
 
 /* 4. Lo mismo, de usted */
 for (const [ms] of CHARLAS.concat(RUTA.map(([, m]) => [[m]]), SABE.map(([, m]) => [[m]]))) { const u = ['Buenos días, ¿me puede ayudar por favor?', ...ms.filter(m => !/^(me quiero|el seguro de vida cubre su|borra)/.test(m)), 'gracias, muy amable']; const {st} = corre(u); if (st.yo.trato === 'usted') bien++; }

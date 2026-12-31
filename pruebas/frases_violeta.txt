@@ -583,3 +583,10 @@ necesito visa para españa? | visaviaje
 si me muero de cáncer el seguro paga? | causamuerte
 me rompieron el vidrio y sacaron el computador | vidrioroto
 la alcaldía me exige una garantía para el contrato | cumplimiento
+¿qué tan probable es que tenga un accidente? | riesgo
+quiero saber qué riesgo tengo de estrellarme | riesgo
+mi riesgo al conducir | riesgo
+¿cuál es la probabilidad de que me choquen? | riesgo
+calcular probabilidad de choque | riesgo
+¿cuánto es el salario mínimo? | salariominimo
+¿me hacen descuento por no chocar? | bonificacion
