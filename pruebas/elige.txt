@@ -1,0 +1,324 @@
+violeta | auto.uso | no trabajo con él | "personal"
+violeta | auto.uso | solo para mi familia | "personal"
+violeta | auto.uso | para ir al trabajo | "personal"
+violeta | auto.uso | no hago entregas | "personal"
+violeta | auto.uso | no, solo personal | "personal"
+violeta | auto.uso | a veces hago Uber | "apps"
+violeta | auto.uso | no lo uso para plataformas | "personal"
+violeta | auto.uso | para todo | "trabajo"
+violeta | auto.uso | para el trabajo | "trabajo"
+violeta | auto.uso | para llevar a los niños al colegio | "personal"
+violeta | auto.uso | personal y a veces trabajo con él | "trabajo"
+violeta | auto.uso | solo fines de semana | "personal"
+violeta | auto.uso | soy taxista | "publico"
+violeta | auto.uso | transporto mercancía | "trabajo"
+violeta | auto.uso | para la finca | "personal"
+violeta | auto.reponer | no | "no"
+violeta | auto.reponer | no podría | "no"
+violeta | auto.reponer | imposible | "no"
+violeta | auto.reponer | sí | "si"
+violeta | auto.reponer | sí podría | "si"
+violeta | auto.reponer | tal vez | "medias"
+violeta | auto.reponer | no, me tocaría endeudarme | "no"
+violeta | auto.reponer | sí, pero endeudándome | "no"
+violeta | auto.reponer | uno más barato | "medias"
+violeta | auto.reponer | ni de riesgos | "no"
+violeta | auto.reponer | claro que sí | "si"
+violeta | auto.reponer | no sé | "no"
+violeta | auto.reponer | quedaría a pie | "no"
+violeta | auto.reponer | tendría que volver a ahorrar | "no"
+violeta | auto.colchon | no tengo nada | 300000
+violeta | auto.colchon | nada | 300000
+violeta | auto.colchon | poquito | 300000
+violeta | auto.colchon | hasta 500 | 500000
+violeta | auto.colchon | 1 millón | 1000000
+violeta | auto.colchon | dos millones | 2000000
+violeta | auto.colchon | no mucho | 300000
+violeta | auto.colchon | unos 800 mil | 800000
+violeta | auto.colchon | cero | 300000
+violeta | auto.colchon | lo que sea | no sabe
+violeta | auto.colchon | no más de un millón | 1000000
+violeta | moto.uso | no hago domicilios | "personal"
+violeta | moto.uso | solo transporte | "personal"
+violeta | moto.uso | para trabajar | "trabajo"
+violeta | moto.uso | para ir a trabajar | "personal"
+violeta | moto.uso | domicilios | "trabajo"
+violeta | moto.uso | soy rappitendero | "trabajo"
+violeta | moto.uso | mototaxi | "apps"
+violeta | moto.uso | no, solo para mí | "personal"
+violeta | moto.uso | para ir a la universidad | "personal"
+violeta | moto.uso | mensajería | "trabajo"
+violeta | moto.reponer | no | "no"
+violeta | moto.reponer | no creo | "no"
+violeta | moto.reponer | sí | "si"
+violeta | moto.reponer | difícil | "no"
+violeta | moto.reponer | me quedo sin trabajo | "no"
+violeta | soat.tipo | es una moto | "moto"
+violeta | soat.tipo | no es moto, es carro | "familiar"
+violeta | soat.tipo | un carro particular | "familiar"
+violeta | soat.tipo | camioneta | "camioneta"
+violeta | soat.tipo | una burbuja | "camioneta"
+violeta | soat.tipo | un camión | "carga"
+violeta | soat.tipo | mi motico | "moto"
+violeta | soat.tipo | un motocarro | "motocarro"
+violeta | soat.tipo | un twingo | "familiar"
+violeta | soat.tipo | una nmax | "moto"
+violeta | vida.dependen | nadie | ["nadie"]
+violeta | vida.dependen | mis hijos no, ya son grandes | ["nadie"]
+violeta | vida.dependen | mi mamá | ["papas"]
+violeta | vida.dependen | mi esposa y mis dos hijas | ["hijos","pareja"]
+violeta | vida.dependen | no tengo hijos, solo mi pareja | ["pareja"]
+violeta | vida.dependen | vivo solo | ["nadie"]
+violeta | vida.dependen | mis papás y mi hermano | ["papas"]
+violeta | vida.dependen | mi hijo de 6 años | ["hijo"]
+violeta | vida.dependen | no tengo a nadie a cargo | ["nadie"]
+violeta | vida.dependen | mi abuela | ["papas"]
+violeta | vida.dependen | todos | ["hijos","pareja"]
+violeta | vida.dependen | mi esposo no, él trabaja | ["nadie"]
+violeta | vida.menor | 6 | 6
+violeta | vida.menor | 8 meses | 0
+violeta | vida.menor | dos añitos | 2
+violeta | vida.menor | acaba de nacer | 0
+violeta | vida.menor | tiene 15 | 15
+violeta | vida.menor | 6 y 9 | 6
+violeta | vida.menor | el menor 4 y el mayor 10 | 4
+violeta | vida.deudas | nada | 0
+violeta | vida.deudas | no debo | 0
+violeta | vida.deudas | no tengo deudas | 0
+violeta | vida.deudas | 8 millones | 8000000
+violeta | vida.deudas | solo la casa | 0
+violeta | vida.deudas | como 20 | 20000000
+violeta | vida.deudas | no sé | 0
+violeta | vida.deudas | solo el crédito del banco | 0
+violeta | vida.deudas | ni un peso | 0
+violeta | vida.tiene | nada | 0
+violeta | vida.tiene | con nada | 0
+violeta | vida.tiene | no tengo nada | 0
+violeta | vida.tiene | 10 millones | 10000000
+violeta | vida.tiene | el seguro de la empresa | {"tiene":0,"deEmpresa":true}
+violeta | vida.tiene | no sé cuánto | 0
+violeta | vida.tiene | tengo ahorros por 5 millones | 5000000
+violeta | vida.tiene | ninguno | 0
+violeta | hogar.soy | es mía | "dueno"
+violeta | hogar.soy | no es mía | "inquilino"
+violeta | hogar.soy | es propia | "dueno"
+violeta | hogar.soy | vivo en arriendo | "inquilino"
+violeta | hogar.soy | soy arrendatario | "inquilino"
+violeta | hogar.soy | la tengo arrendada | "arrendador"
+violeta | hogar.soy | la arriendo | "arrendador"
+violeta | hogar.soy | es de mis papás | "inquilino"
+violeta | hogar.soy | soy el dueño | "dueno"
+violeta | hogar.soy | soy inquilino | "inquilino"
+violeta | hogar.soy | no es propia, pago arriendo | "inquilino"
+violeta | hogar.soy | vivo con mis papás | "inquilino"
+violeta | hogar.soy | es mía pero la tengo alquilada | "arrendador"
+violeta | hogar.tipo | apartamento | "apartamento"
+violeta | hogar.tipo | casa | "casa"
+violeta | hogar.tipo | un apto | "apartamento"
+violeta | hogar.tipo | es un apartaestudio | "apartamento"
+violeta | hogar.tipo | no es casa, es apartamento | "apartamento"
+violeta | hogar.tipo | una casa de dos pisos | "casa"
+violeta | hogar.tipo | una finca | "casa"
+violeta | hogar.tipo | conjunto cerrado | no entendió
+violeta | hogar.cosas | 20 millones | 20000000
+violeta | hogar.cosas | no mucho | 8000000
+violeta | hogar.cosas | como 15 | 15000000
+violeta | hogar.cosas | no sé | no sabe
+violeta | hogar.cosas | poco, unos 8 millones | 8000000
+violeta | hogar.cosas | tengo pocas cosas | 8000000
+violeta | salud.quienes | solo para mí | "una persona"
+violeta | salud.quienes | para todos | "la familia"
+violeta | salud.quienes | mi esposa y yo | "la pareja"
+violeta | salud.quienes | mis papás | "los papás"
+violeta | salud.quienes | no para mí, para mi mamá | "los papás"
+violeta | salud.quienes | la familia | "la familia"
+violeta | salud.quienes | mis hijos | "la familia"
+violeta | salud.quienes | para mi bebé | "la familia"
+violeta | salud.quienes | mi hijo y yo | "la familia"
+violeta | salud.quienes | somos cuatro | "la familia"
+violeta | salud.preocupa | las citas | "citas"
+violeta | salud.preocupa | que me dé un cáncer | "grave"
+violeta | salud.preocupa | todo | "hospital"
+violeta | salud.preocupa | una operación | "hospital"
+violeta | salud.preocupa | una emergencia de noche | "casa"
+violeta | salud.preocupa | que la EPS se demora mucho | "citas"
+violeta | salud.preocupa | no me preocupa nada | "citas"
+violeta | salud.preocupa | los niños se enferman mucho | "casa"
+violeta | salud.bolsillo | ajustado | "corto"
+violeta | salud.bolsillo | no tengo mucho | "corto"
+violeta | salud.bolsillo | normal | "medio"
+violeta | salud.bolsillo | no hay problema de plata | "amplio"
+violeta | salud.bolsillo | bien | "medio"
+violeta | salud.bolsillo | poquito | "corto"
+violeta | salud.bolsillo | medio | "medio"
+violeta | salud.bolsillo | regular | "medio"
+violeta | salud.bolsillo | lo que cueste | "amplio"
+violeta | salud.bolsillo | apretado | "corto"
+violeta | viaje.destino | Madrid | {"destino":"europa","lugar":"Madrid"}
+violeta | viaje.destino | a España | {"destino":"europa","lugar":"España"}
+violeta | viaje.destino | Cancún | {"destino":"cerca","lugar":"Cancun"}
+violeta | viaje.destino | San Andrés | {"destino":"aqui","lugar":"San Andres"}
+violeta | viaje.destino | Miami | {"destino":"norte","lugar":"Miami"}
+violeta | viaje.destino | no salgo del país | {"destino":"aqui","lugar":"Colombia"}
+violeta | viaje.destino | Japón | {"destino":"lejos","lugar":"Japón"}
+violeta | viaje.destino | por varios países de Europa | {"destino":"europa","lugar":"Europa"}
+violeta | viaje.destino | Perú | {"destino":"cerca","lugar":"Perú"}
+violeta | viaje.destino | Brasil | {"destino":"cerca","lugar":"Brasil"}
+violeta | viaje.destino | Santa Marta | {"destino":"aqui","lugar":"Santa Marta"}
+violeta | viaje.destino | Turquía | {"destino":"lejos","lugar":"Turquia"}
+violeta | mascota.animal | un gato | {"animal":"gato","manejo":false}
+violeta | mascota.animal | perrito | {"animal":"perro","manejo":false}
+violeta | mascota.animal | un labrador | {"animal":"perro","manejo":false}
+violeta | mascota.animal | no tengo raza, es criollo | {"animal":"perro","manejo":false}
+violeta | mascota.animal | un pitbull | {"animal":"perro","manejo":true}
+violeta | mascota.animal | una gatica | {"animal":"gato","manejo":false}
+violeta | mascota.animal | un french | {"animal":"perro","manejo":false}
+violeta | mascota.animal | no es perro, es gato | {"animal":"gato","manejo":false}
+violeta | mascota.animal | dos perros | {"animal":"perro","manejo":false}
+violeta | mascota.animal | un loro | no entendió
+violeta | mascota.fondo | no | false
+violeta | mascota.fondo | no podría | false
+violeta | mascota.fondo | sí | true
+violeta | mascota.fondo | no tengo esa plata | false
+violeta | mascota.fondo | ni loco | false
+violeta | mascota.fondo | con la tarjeta | false
+violeta | mascota.fondo | tal vez | false
+violeta | mascota.fondo | sí, haciendo un esfuerzo | true
+violeta | arriendo.rol | soy el dueño | "dueno"
+violeta | arriendo.rol | voy a vivir ahí | "inquilino"
+violeta | arriendo.rol | soy el arrendador | "dueno"
+violeta | arriendo.rol | soy el inquilino | "inquilino"
+violeta | arriendo.rol | no soy el dueño | "inquilino"
+violeta | arriendo.rol | lo voy a arrendar | no entendió
+violeta | arriendo.rol | soy propietaria | "dueno"
+violeta | arriendo.rol | voy a tomarlo | "inquilino"
+violeta | empresa.local | es propio | "propio"
+violeta | empresa.local | no es propio | "arrendado"
+violeta | empresa.local | arrendado | "arrendado"
+violeta | empresa.local | en mi casa | "casa"
+violeta | empresa.local | no tengo local | "no"
+violeta | empresa.local | pago arriendo | "arrendado"
+violeta | empresa.local | es de mi papá | "arrendado"
+violeta | empresa.local | trabajo virtual | "no"
+violeta | empresa.local | vendo por internet | "no"
+violeta | empresa.local | en una plaza | "arrendado"
+violeta | empresa.local | a domicilio | "no"
+violeta | empresa.empleados | solo yo | 0
+violeta | empresa.empleados | ninguno | 0
+violeta | empresa.empleados | no tengo empleados | 0
+violeta | empresa.empleados | somos 4 | 3
+violeta | empresa.empleados | dos | 2
+violeta | empresa.empleados | 3 y yo | 3
+violeta | empresa.empleados | mi esposa me ayuda | 1
+violeta | empresa.empleados | como diez | 10
+violeta | empresa.empleados | nadie más | 0
+violeta | empresa.aguanta | nada | "unos días"
+violeta | empresa.aguanta | ni un mes | "unos días"
+violeta | empresa.aguanta | una semana | "unos días"
+violeta | empresa.aguanta | dos meses | "un mes"
+violeta | empresa.aguanta | no aguantaría | "unos días"
+violeta | empresa.aguanta | seis meses | "tres meses o más"
+violeta | empresa.aguanta | poco | "unos días"
+violeta | empresa.aguanta | unos 15 días | "unos días"
+violeta | cumplimiento.con | con la alcaldía | "estado"
+violeta | cumplimiento.con | con una empresa | "privado"
+violeta | cumplimiento.con | con el Estado | "estado"
+violeta | cumplimiento.con | no es con el Estado, es privada | "privado"
+violeta | cumplimiento.con | con una constructora | "privado"
+violeta | cumplimiento.con | con el SENA | "estado"
+violeta | cumplimiento.con | particular | "privado"
+violeta | cumplimiento.con | con un conjunto residencial | "privado"
+violeta | renueva.de | del carro | "carro"
+violeta | renueva.de | de la moto | "moto"
+violeta | renueva.de | del apartamento | "casa"
+violeta | renueva.de | de vida | "vida"
+violeta | renueva.de | el SOAT | no entendió
+violeta | renueva.de | medicina prepagada | "salud"
+violeta | renueva.de | del negocio | "empresa"
+violeta | general.dependen | nadie | ["nadie"]
+violeta | general.dependen | mis hijos | ["hijos"]
+violeta | general.dependen | no, nadie | ["nadie"]
+violeta | general.dependen | mi mamá | ["papas"]
+violeta | general.dependen | no tengo hijos | ["nadie"]
+violeta | general.bienes | nada | []
+violeta | general.bienes | un carro | ["carro"]
+violeta | general.bienes | no tengo carro ni moto | []
+violeta | general.bienes | casa propia y moto | ["moto","casa"]
+violeta | general.bienes | vivo en arriendo y tengo moto | ["moto","arriendo"]
+violeta | general.bienes | no tengo casa, tengo carro | ["carro"]
+violeta | general.bienes | un apartamento | ["casa"]
+violeta | general.bienes | solo la moto | ["moto"]
+violeta | general.bienes | nada de eso | []
+violeta | general.bienes | vivo con mis papás | []
+violeta | general.aguante | ninguno | 0
+violeta | general.aguante | nada | 0
+violeta | general.aguante | dos meses | 2
+violeta | general.aguante | un mes | 1
+violeta | general.aguante | ni uno | 0
+violeta | general.aguante | no tengo ahorros | 0
+violeta | general.aguante | como medio año | 6
+violeta | general.aguante | un año | 12
+violeta | siniestro.seguro | todo riesgo | "todo"
+violeta | siniestro.seguro | no tengo todo riesgo, solo terceros | "terceros"
+violeta | siniestro.seguro | solo el SOAT | "soat"
+violeta | siniestro.seguro | ninguno | "no"
+violeta | siniestro.seguro | no tengo seguro | "no"
+violeta | siniestro.seguro | no tengo ni SOAT | "no"
+violeta | siniestro.seguro | se me venció | "no"
+violeta | siniestro.seguro | no sé | "nose"
+violeta | siniestro.seguro | sí tengo | "si"
+violeta | siniestro.seguro | tengo póliza | "si"
+violeta | siniestro.seguro | solo contra terceros | "terceros"
+violeta | siniestro.seguro | el otro tiene todo riesgo, yo no | "no"
+violeta | siniestro.seguro | terceros | "terceros"
+violeta | siniestro.seguro | el obligatorio | "soat"
+violeta | siniestro.seguro | nada | "no"
+violeta | siniestro.culpa | mía | "mia"
+violeta | siniestro.culpa | no fue mi culpa | "otro"
+violeta | siniestro.culpa | la culpa no fue mía | "otro"
+violeta | siniestro.culpa | del otro | "otro"
+violeta | siniestro.culpa | el otro no tuvo la culpa | "duda"
+violeta | siniestro.culpa | yo no tuve la culpa | "otro"
+violeta | siniestro.culpa | yo me pasé el semáforo | "mia"
+violeta | siniestro.culpa | me chocó por detrás | "otro"
+violeta | siniestro.culpa | de ninguno | "duda"
+violeta | siniestro.culpa | no sé | "duda"
+violeta | siniestro.culpa | de los dos | "duda"
+violeta | siniestro.culpa | él se pasó el pare | "otro"
+violeta | siniestro.culpa | no fue culpa del otro | "duda"
+violeta | siniestro.culpa | mi culpa | "mia"
+violeta | siniestro.culpa | yo lo choqué | "mia"
+violeta | siniestro.dias | hoy | 0
+violeta | siniestro.dias | ayer | 1
+violeta | siniestro.dias | antier | 2
+violeta | siniestro.dias | hace un rato | 0
+violeta | siniestro.dias | el lunes | 2
+violeta | siniestro.dias | anoche | 1
+violeta | siniestro.dias | hace dos días | 2
+violeta | siniestro.dias | el 10 de enero | 3
+violeta | siniestro.dias | hace como un mes | 30
+violeta | siniestro.dias | el sábado pasado | 4
+violeta | siniestro.dias | esta mañana | 0
+violeta | siniestro.dias | no me acuerdo | no sabe
+violeta | siniestro.cuenta | tenía pensión | ["pensión"]
+violeta | siniestro.cuenta | no tenía seguro | []
+violeta | siniestro.cuenta | no tenía nada | []
+violeta | siniestro.cuenta | no cotizaba | []
+violeta | siniestro.cuenta | no sé | []
+violeta | siniestro.cuenta | fue en una moto | ["accidente de tránsito"]
+violeta | siniestro.cuenta | era pensionado | ["pensión"]
+violeta | siniestro.cuenta | trabajaba en una empresa | ["pensión"]
+violeta | siniestro.cuenta | fue trabajando | ["accidente de trabajo"]
+violeta | siniestro.cuenta | no fue accidente, fue enfermedad | []
+violeta | siniestro.cuenta | tenía un seguro de vida con el banco | ["seguro de vida"]
+violeta | negado.motivo | que no está cubierto | "excluido"
+violeta | negado.motivo | que avisé tarde | "tarde"
+violeta | negado.motivo | que me faltan papeles | "papeles"
+violeta | negado.motivo | que no pagué a tiempo | "mora"
+violeta | negado.motivo | que omití una enfermedad | "oculto"
+violeta | negado.motivo | no me han dicho nada | "demora"
+violeta | negado.motivo | me ofrecen muy poquito | "menos"
+violeta | negado.motivo | que iba borracho | "excluido"
+violeta | negado.motivo | que el pase estaba vencido | "excluido"
+violeta | negado.motivo | que fue culpa mía | "otro"
+violeta | negado.motivo | dicen que no, y ya | "otro"

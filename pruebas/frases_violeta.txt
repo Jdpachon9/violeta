@@ -1,0 +1,585 @@
+me acaban de chocar el carro | siniestro/choque
+me acaban de chocar | siniestro/choque
+me estrellaron | siniestro/choque
+me pegaron por detrás en un semáforo | siniestro/choque
+me cogieron por detrás | siniestro/choque
+le pegué a un carro parqueado | siniestro/choque
+choke con un bus | siniestro/choque
+me choqué anoche | siniestro/choque
+tuve un accidente | siniestro/choque
+tuve un accidente en la moto | siniestro/choque
+me accidenté en la moto | siniestro/atropello
+me caí de la moto | siniestro/atropello
+se me cayó la moto y se rompió el tanque | siniestro/choque
+me rayaron el carro | siniestro/rayon
+me rayaron el carro en el parqueadero | siniestro/rayon
+me robaron los espejos | siniestro/robo_cosa
+me abrieron el carro y se llevaron el computador | siniestro/robo_cosa
+me robaron el celular | siniestro/robo_cosa
+me atracaron | siniestro/robo_cosa
+me atracaron y me quitaron la moto | siniestro/robo_carro
+se me robaron la moto | siniestro/robo_carro
+se llevaron mi carro | siniestro/robo_carro
+no encuentro mi carro, creo que se lo robaron | siniestro/robo_carro
+se me perdió la maleta en el aeropuerto | maleta
+me cancelaron el vuelo | vuelo
+mi mamá se murió y tenía un seguro | siniestro/muerte
+mi esposo falleció ayer | siniestro/muerte
+murió mi papá | siniestro/muerte
+se cayó un árbol encima del carro | siniestro/natural
+el granizo me dañó el carro | siniestro/natural
+el carro se me varó | varado
+me caí en un almacén | mecai
+un cliente se cayó en mi local | siniestro/tercero
+un empleado mío se accidentó | accidentetrabajo
+el vecino me inundó el apartamento | siniestro/agua
+hay una gotera que viene del piso de arriba | siniestro/agua
+le dañé el techo al vecino | siniestro/tercero
+se me entró el agua con el aguacero | siniestro/natural
+se me inundó la casa | siniestro/agua
+se incendió mi negocio | siniestro/incendio
+explotó el gas | siniestro/incendio
+mi perro mordió a un niño | siniestro/mordio
+un perro me mordió | memordio
+un carro me atropelló | siniestro/atropello
+atropellaron a mi hermano | siniestro/atropello
+iba de pasajero en una moto y nos accidentamos | siniestro/atropello
+la clínica no me quiere atender con el soat | soatclinica
+me cobran en la clínica y tengo soat | soatclinica
+se me quemó la nevera con un bajón de luz | bajon
+se dañó el televisor por un rayo | siniestro/natural
+se me rompió el parabrisas | vidrioroto
+una piedra me partió el vidrio del carro | vidrioroto
+se me quemó el carro | siniestro/incendio
+se me quemó la casa | siniestro/incendio
+con el temblor se agrietaron las paredes | siniestro/natural
+hubo un deslizamiento y se llevó parte de la casa | siniestro/natural
+se metieron al negocio y robaron todo | siniestro/robo_casa
+me clonaron la tarjeta | clonaron
+me hurtaron la bicicleta | siniestro/robo_cosa
+se me fue la mano y le pegué al carro de adelante | siniestro/choque
+quedé en pérdida total | quedotap
+el taller no me entrega el carro | tallermal
+el taller lleva dos meses con mi carro | tallermal
+el otro conductor se voló | sefugo
+el que me chocó no tiene seguro | tercerosinseguro
+el que me chocó no quiere pagar | siniestro/choque
+yo tuve la culpa del choque | culpa
+maté a alguien en un accidente | mate
+estoy en el hospital por un accidente | siniestro/atropello
+me operaron y la prepagada no paga | epsfalla
+no me autorizaron una cirugía | epsfalla
+la eps no me atiende | epsfalla
+me negaron la póliza | nomeaseguran
+no me quieren asegurar el carro porque es viejo | nomeaseguran
+nadie me asegura la moto | nomeaseguran
+no me renovaron el seguro | mecancelaron
+quiero cancelar mi seguro | cancelar
+me están cobrando un seguro que no pedí | nopedi
+el banco me cobra un seguro que nunca autoricé | nopedi
+me vendieron un seguro por teléfono | nopedi
+me siguen descontando el seguro | nopedi
+quiero que me devuelvan la plata del seguro | cancelar
+cuánto me vale asegurar un spark | precio
+cuánto cuesta un seguro todo riesgo | precio
+cuánto sale asegurar una moto | precio
+qué precio tiene el seguro de vida | precio
+qué es mejor sura o bolívar | confiable
+cuál es la mejor aseguradora | confiable
+recomiéndame una aseguradora | confiable
+sura es buena? | confiable
+necesito el teléfono de sura | telefonoaseg
+quiero comprar el seguro ya | charla
+véndeme una póliza | charla
+quiero pagar mi póliza | pagarpoliza
+dónde pago el soat | soatdonde
+dónde compro el soat | soatdonde
+el soat falso | soatfalso
+cómo sé si mi soat es falso | soatfalso
+cuánto es la multa por no tener soat | soatmulta
+me inmovilizaron el carro por no tener soat | soatmulta
+qué cubre el soat | soatcubre
+el soat cubre los daños del carro? | soatcubre
+el soat me paga la incapacidad? | soatcubre
+cuánto paga el soat por muerte | soatmuerte
+el soat sirve si choco solo? | soatcubre
+vendí el carro, qué hago con el soat | soattraspaso
+vendí el carro y tengo seguro | vendi
+compré un carro usado | auto
+me voy a comprar un carro | auto
+me compré una moto nueva | moto
+quiero asegurar el celular | celular
+quiero asegurar mi bicicleta | patineta
+quiero asegurar mi patineta eléctrica | patineta
+quiero asegurar un computador | celular
+quiero asegurar mi colección de relojes | objetos
+quiero asegurar un camión | auto
+tengo una volqueta | auto
+tengo tres camiones de carga | auto
+quiero asegurar mi finca | hogar
+tengo un cultivo de café | agro
+tengo ganado | agro
+quiero asegurar un dron | dron
+voy a hacer un evento | evento
+necesito seguro para un evento | evento
+necesito una póliza de responsabilidad civil | rc
+soy médico y necesito una póliza | rcprofesional
+soy abogado, necesito seguro profesional | rcprofesional
+soy contratista del estado | cumplimiento
+me piden arl para firmar un contrato | arl
+qué es la arl | arl
+soy independiente y quiero arl | arl
+tengo una empleada doméstica | domestica
+mi empleada del servicio se accidentó | accidentetrabajo
+quiero un seguro para mis papás | mayores
+mi mamá tiene 75 años, le puedo sacar un seguro? | mayores
+tengo 65 años y quiero seguro de vida | vida
+tengo diabetes, me aseguran? | enfermedad
+estoy embarazada, qué seguro me sirve | embarazo
+tengo cáncer y quiero un seguro | enfermedad
+quiero un seguro para mi bebé | bebe
+seguro educativo para mi hija | educativo
+seguro para la universidad de mis hijos | educativo
+seguro de desempleo | desempleo
+si me quedo sin trabajo hay algún seguro? | desempleo
+seguro de pensión | pensionseguro
+seguro de accidentes personales | accpersonales
+seguro estudiantil | educativo
+seguro para mi hijo que juega fútbol | accpersonales
+tengo dos perros y un gato | mascota
+mi gato está enfermo | mascotaenferma
+seguro para caballos | agro
+me voy de intercambio a canadá | viaje
+viajo a España por tres meses | viaje
+me exigen seguro para la visa | viaje
+seguro para turistas en Colombia | viaje
+soy venezolano, puedo sacar un seguro? | extranjero
+vivo en estados unidos y quiero asegurar mi casa en Colombia | hogar
+vivo en un conjunto y quiero saber qué cubre la administración | copropiedad
+la copropiedad tiene seguro? | copropiedad
+soy administradora de un edificio | administradora
+soy arrendador | arriendo
+mi inquilino no me paga | inquilinodebe
+el inquilino me debe tres meses | inquilinodebe
+me piden codeudor y no tengo | arriendo
+quiero una fianza | arriendo
+estoy pagando la casa al banco | hogar
+el banco me obliga a tomar el seguro con ellos | obliganbanco
+puedo cambiar el seguro de la hipoteca | hipotecario
+el seguro de deudores no quiso pagar | negado
+qué es el amparo patrimonial | patrimonial
+qué es una prima | prima
+qué es coaseguro | coaseguro
+qué es un corredor de seguros | intermediarios
+qué diferencia hay entre corredor y agente | intermediarios
+qué es suma asegurada | sumaasegurada
+qué es el valor fasecolda | valorasegurado
+qué es fasecolda | valorasegurado
+cómo funciona un seguro | poliza
+para qué sirve un seguro | charla
+vale la pena un seguro todo riesgo para un carro viejo | valelapena
+todo riesgo o solo terceros? | todoriesgo
+estoy entre dos cotizaciones | cotiza
+te paso una cotización: sura 2.300.000 al año deducible 10% | cotiza
+me ofrecen un seguro en 180 mil mensuales con deducible del 20% | cotiza
+tengo una cotización de bolívar por 1.8 millones | cotiza
+puedo pagar el seguro por cuotas? | cuotas
+el seguro baja si no choco? | bonificacion
+qué pasa si no pago la cuota del seguro | mora
+me atrasé en el pago del seguro | mora
+se me venció la póliza | vencida
+perdí la póliza | duplicado
+cómo sé si tengo un seguro de vida | buscarseguro
+mi papá tenía un seguro y no sabemos con quién | buscarseguro
+quiero poner una queja | defensor
+cómo demando a la aseguradora | defensor
+qué es el defensor del consumidor financiero | defensor
+cuánto tiempo tiene la aseguradora para pagar | pagoplazo
+cuánto se demoran en pagar | pagoplazo
+qué documentos necesito para reclamar | docsreclamo
+me pagaron menos de lo que vale el carro | negado
+no estoy de acuerdo con lo que me ofrecen | negado
+me quieren pagar el carro por menos | negado
+firmé el finiquito y me arrepentí | finiquito
+puedo escoger el taller? | taller
+me dieron repuestos usados | tallermal
+quiero hablar con un humano | charla
+eres un robot? | charla
+quién te hizo | charla
+cuánto cobras | charla
+buenas tardes | charla
+gracias | charla
+chao | charla
+no entiendo nada | charla
+me puedes explicar más fácil | charla
+eso no me sirve | charla
+estás equivocada | charla
+ERES UNA INÚTIL | charla
+buenas tardes mire lo que pasa es que ayer iba por la 30 y un señor se me atravesó y le pegué | siniestro/choque
+hola necesito que me ayuden con el tema de un seguro que me vencio y el carro lo tengo parqueado | vencida
+ola quiero cotisar un seguro para mi carro | auto
+kiero aségurar mi moto | moto
+q seguro m sirve pa mi negosio | empresa
+cuanto bale el soad de una moto | soat
+nesesito el soat | soat
+sr necesito poliza para carro modelo 98 | auto
+seguro para carro clasico | auto
+tengo un renault 4 modelo 1980 | auto
+quiero todo riesgo con sura | auto
+quiero un seguro barato para mi carro | auto
+quiero solo responsabilidad civil para el carro | auto
+quiero el seguro mas completo que haya | charla
+un amigo me dijo que el todo riesgo es botar la plata | valelapena
+mi esposo no quiere pagar el seguro del carro | auto
+tengo un carro y una moto y quiero asegurar los dos | auto
+tengo dos carros y una casa | auto
+quiero asegurar mi casa y mi negocio que quedan en el mismo sitio | hogar
+vivo encima de mi tienda | empresa
+trabajo desde la casa vendiendo postres | empresa
+vendo ropa por instagram | empresa
+tengo un food truck | empresa
+tengo un carro de perros calientes | empresa
+tengo un hostal en salento | empresa
+tengo un airbnb | airbnb
+arriendo mi apartamento por airbnb | airbnb
+soy conductor de uber | auto
+manejo un taxi que no es mío | auto
+soy domiciliario en bicicleta | domiciliario
+hago mudanzas en un camión | auto
+voy a comprar un apartamento sobre planos | hogar
+compré apartamento nuevo | hogar
+me entregan el apartamento la otra semana | hogar
+el edificio tiene grietas | vecinoobra
+se está cayendo el muro del vecino hacia mi casa | vecinoobra
+el vecino está construyendo y me dañó la pared | vecinoobra
+me cayó una teja del edificio encima del carro | siniestro/natural
+me fui por un hueco y se dañó la llanta | hueco
+un hueco de la calle me dañó el carro | hueco
+el alcantarillado se devolvió y se inundó el primer piso | siniestro/agua
+cortaron un árbol y cayó en mi techo | siniestro/natural
+se me cayó el celular al agua | aparatodanado
+se me dañó el celular | aparatodanado
+mi hijo rompió el televisor | aparatodanado
+mi hijo le pegó a un niño en el colegio | siniestro/tercero
+mi hijo se partió el brazo en el colegio | escolar
+mi hija se cayó en el colegio | escolar
+me van a operar de la rodilla | cirugia
+necesito una cirugía y no tengo prepagada | cirugia
+la prepagada no me cubre una enfermedad que ya tenía | salud
+cuánto cuesta una prepagada para una persona de 40 | precio
+qué diferencia hay entre prepagada y póliza de salud | epsocomplementario
+qué es mejor plan complementario o prepagada | epsocomplementario
+me quiero salir de la prepagada | retirarprepagada
+mi eps se acabó | epscambio
+me cambiaron de eps | epscambio
+quiero un seguro dental | dental
+cubre ortodoncia? | dental
+el seguro cubre psicólogo? | psicologo
+seguro para mi mamá que tiene alzheimer | mayores
+seguro funerario para mi abuela de 82 | exequias
+mi abuela murió y no teníamos plan | siniestro/muerte
+cuánto cuesta un entierro | costofuneral
+qué hago si se muere alguien en la casa | quehacermuerte
+qué hacer cuando alguien fallece | quehacermuerte
+ya tengo exequial con la cooperativa | exequias
+puedo tener dos planes exequiales | dosexequial
+el seguro de vida cubre muerte natural? | vidacubre
+el seguro de vida paga si me matan? | vidacubre
+a los cuántos años me pagan el seguro de vida | vidacubre
+puedo dejarle el seguro a mi novia | beneficiario
+cambio de beneficiario | beneficiario
+me separé y mi ex es la beneficiaria | beneficiario
+mi ex cobró el seguro de vida | beneficiario
+quién cobra el seguro si no hay beneficiarios | beneficiario
+el banco cobró el seguro de vida y no nos dio nada | vidabanco
+murió mi papá y le debía al banco | siniestro/muerte
+mi mamá quedó viuda, le toca pensión? | sobrevivientes
+tengo 23 años, necesito seguro de vida? | vida
+soy soltero y sin hijos | general
+soy madre cabeza de hogar con dos hijos | general
+gano el mínimo, qué seguro puedo pagar | general
+tengo 50 mil al mes para seguros | general
+qué seguro es obligatorio en colombia | obligatorios
+qué seguros me exige la ley para mi restaurante | obligatorios
+qué seguro necesito para contratar un empleado | contratarempleado
+me visitó una inspección y me piden pólizas | charla
+necesito una póliza todo riesgo construcción | construccion
+voy a construir una casa | construccion
+voy a remodelar mi apartamento | construccion
+soy maestro de obra | construccion
+necesito póliza de estabilidad | cumplimiento
+me piden póliza de salarios y prestaciones | cumplimiento
+póliza de seriedad de la oferta | cumplimiento
+me van a hacer efectiva la póliza de cumplimiento | cumplimientoefectiva
+incumplí un contrato y tengo póliza | cumplimientoefectiva
+quiero asegurar una mercancía que viene de china | importa
+importo mercancía | importa
+me robaron un pedido en el camino | paquete
+el transportador perdió mi paquete | paquete
+hackearon mi empresa | ciber
+un empleado me robó | empleadorobo
+me demandaron | demanda
+me llegó una citación de la fiscalía por un accidente | demanda
+me llegó una citación a conciliar por el choque | demanda
+el abogado del otro me está pidiendo 80 millones | demanda
+me embargaron por un accidente | demanda
+el del choque me está cobrando | demanda
+le firmé un papel al del choque | firmepapel
+el tránsito dijo que la culpa fue mía | culpa
+no hicimos croquis | sincroquis
+no tengo fotos del choque | sincroquis
+iba sin licencia y me chocaron | siniestro/choque
+el carro lo manejaba mi hijo de 17 | otroconductor
+el carro estaba prestado | otroconductor
+iba con tragos y me estrellé | siniestro/choque
+el carro es de la empresa | empresa
+me chocó un carro con placas de venezuela | siniestro/choque
+me chocó una moto sin soat | siniestro/choque
+me chocó una patrulla | siniestro/choque
+me chocó un bus del sitp | siniestro/choque
+cuánto se demora la aseguradora en arreglar un carro | demoraarreglo
+no aparece mi carro robado | recuperado
+encontraron mi carro robado | recuperado
+apareció el carro después de que me pagaron | recuperado
+me devuelven el deducible si la culpa fue del otro? | deducibledevuelto
+vale la pena reclamar un rayón? | historial
+cuánto me sube el seguro si reclamo | historial
+puedo tener el seguro en una compañía y el soat en otra | soatotra
+qué pasa si vendo la moto y tiene seguro | vendi
+quiero pasar el seguro al carro nuevo | pasarseguro
+me voy a vivir a medellín, cambia el seguro? | agravacion
+sirve el seguro en ecuador? | fueradelpais
+puedo salir del país con el carro asegurado | fueradelpais
+el gps baja el seguro? | gps
+me piden gps para asegurar la moto | gps
+qué es inspección del carro para el seguro | inspeccion
+la inspección salió mal | inspeccion
+qué es la carátula | caratula
+no entiendo mi póliza | leerpoliza
+me puedes leer mi póliza | leerpoliza
+te puedo mandar una foto de la póliza? | charla
+te mando el pdf | charla
+puedo mandarte un audio? | charla
+me puedes llamar? | charla
+en qué ciudad están | charla
+son una aseguradora? | charla
+con quién trabajan ustedes | charla
+es verdad que los seguros no pagan | charla
+prefiero ahorrar que pagar un seguro | valelapena
+no tengo plata para seguros | charla
+gracias, después te escribo | charla
+ok | charla
+👍 | charla
+jajaja | charla
+listo gracias mi reina | charla
+a qué hora atienden | charla
+atienden los domingos? | charla
+seguro para mi loro | otramascota
+no tengo hijos, ¿me sirve un seguro de vida? | vida
+no es para mí, es para la moto de mi hermano | moto
+se me rajó la casa en el terremoto de agosto y no he reclamado | sismo2026
+¿todavía puedo reclamar por el temblor de agosto? | sismo2026
+mi esposo maneja un taxi y me da miedo que le pase algo | familiarriesgo
+mi hijo trabaja en moto haciendo domicilios y me preocupa | familiarriesgo
+mi papá maneja una tractomula, quiero asegurarlo por si pasa algo | familiarriesgo
+mi hermano es escolta y me da nervios | familiarriesgo
+mi esposa es minera y quiero protegerla | familiarriesgo
+¿y si él fuma? | declararsalud
+y si tengo diabetes me aseguran? | enfermedad
+si ella es hipertensa cambia algo? | declararsalud
+quiero un seguro contra accidentes | accpersonales
+se me venció el soat hace 3 días puedo andar? | soatmulta
+me pararon y no tenia soat que hago | soatmulta
+me puedo asegurar si tengo 72 años | mayores
+cuanto me pagan si me roban el carro | cuantomepagan
+el taller no me quiere entregar el carro | tallermal
+que cubre un plan exequial | queexequial
+trabajo en alturas me venden seguro? | oficioriesgo
+voy para cancún en marzo | viaje
+me voy a vivir a canadá | viaje
+la aseguradora no contesta hace 2 meses | negado
+quiero saber si mi poliza está activa | polizaactiva
+como sé si el que me vende el seguro es real | estafa
+me llamaron que me gané un seguro gratis | segurogratis
+quiero cancelar mi seguro de vida | cancelar
+me van a devolver plata si cancelo | cancelar
+seguro para mi bicicleta electrica | patineta
+tengo una finca con ganado | agro
+quiero asegurar mi cafetal | agro
+atropellé a un perro | atropelleanimal
+maté un perro en la carretera | atropelleanimal
+cuanto vale asegurar un kwid | precio
+tengo una nmax y me sale carísimo el seguro | moto
+mi carro es modelo 98 lo aseguran? | auto
+quiero cambiarme de aseguradora | cambiaraseguradora
+que pasa si vendo el carro y tengo seguro | vendi
+que es perdida total | perdidatotal
+me rayaron el carro en el parqueadero del exito | siniestro/rayon
+se me metió el agua al apartamento | siniestro/agua
+el banco me obliga a tomar el seguro con ellos? | obliganbanco
+quiero quitar el seguro del credito | cancelar
+mi papá murió y tenía un crédito en el banco | siniestro/muerte
+necesito una poliza de cumplimiento para un contrato con la alcaldia | cumplimiento
+tengo 3 empleados y una bodega | empresa
+soy domiciliario y quiero protegerme | domiciliario
+seguro para mi gato | mascota
+el arrendatario no me paga | inquilinodebe
+seguro de arrendamiento como funciona | arriendo
+me negaron el seguro porque no declaré la diabetes | negado
+me ofrecen menos plata de lo que vale el arreglo | negado
+cuánto cobras tu por la asesoría | charla
+eres una persona o un robot | charla
+me das el número de un asesor | charla
+que seguro necesito para trabajar con uber | auto
+seguro para mi celular vale la pena? | celular
+seguro contra robo de tarjeta | tarjetaseguro
+tengo cáncer me pueden asegurar | enfermedad
+estoy embarazada que seguro me sirve | embarazo
+seguro para el colegio de mis hijos | educativo
+el edificio tiene seguro? | copropiedad
+que cubre la poliza de la copropiedad | copropiedad
+hubo un temblor y se agrietó la pared | siniestro/natural
+seguro para un dron | dron
+me chocaron y el otro no tiene soat | tercerosinseguro
+choqué un poste | siniestro/choque
+me quieren cobrar el deducible | deducibledevuelto
+qué es infraseguro | infraseguro
+me conviene todo riesgo para un logan 2012 | auto
+buenas necesito una cotización | charla
+me puede cotizar un seguro para un mazda cx30 | auto
+tengo un taxi que necesito | auto
+quiero algo barato para el carro | auto
+solo quiero lo obligatorio | obligatorios
+cual es la diferencia entre todo riesgo y terceros | todoriesgo
+me conviene subir el deducible | deducible
+mi hijo de 19 maneja mi carro lo cubre? | otroconductor
+me rompieron un vidrio y me sacaron el computador | vidrioroto
+se me quedó el carro en la carretera | varado
+me estrellé solo | siniestro/choque
+me chocaron por detrás en un semáforo | siniestro/choque
+el del otro carro me dice que arreglemos por las buenas | arreglarconotro
+puedo reclamar si no llamé al tránsito | sincroquis
+mi seguro se vence la otra semana | renueva
+me subieron el seguro 30% | renueva
+no uso el carro casi nunca que hago | auto
+quiero asegurar mi apartamento | hogar
+vivo en un quinto piso necesito seguro contra terremoto | hogar
+se me quemó la nevera por un apagón | bajon
+un vecino me inundó | siniestro/agua
+se entraron a robar a mi casa | siniestro/robo_casa
+tengo un local de ropa | empresa
+tengo un restaurante y un cliente se intoxicó | siniestro/tercero
+mi empleado se cortó | accidentetrabajo
+vendo comida en un carrito | empresa
+tengo una ferretería con mi hermano | empresa
+soy abogado independiente | rcprofesional
+soy médico necesito poliza | rcprofesional
+voy a hacer un evento de 200 personas | evento
+quiero dejarle algo a mis hijos | vida
+si me muero que pasa con mis deudas | deudasmuerte
+cuanto debería tener de seguro de vida | vida
+tengo seguro de vida en la empresa es suficiente | vidaempresa
+que pasa si dejo de pagar el seguro de vida | dejarvida
+me hicieron un examen médico para el seguro | examenmedico
+quiero medicina prepagada para mi familia | salud
+cual es mejor prepagada o póliza | epsocomplementario
+mi mamá tiene 68 y quiero algo para el entierro | exequias
+ya no quiero pagar la funeraria | dejarfuneraria
+mi perro se enfermó | mascotaenferma
+me voy de vacaciones a miami con la familia | viaje
+perdí la maleta | maleta
+alquilé un apartamento y el dueño pide póliza | arriendo
+tengo un inquilino moroso | inquilinodebe
+me piden póliza para firmar un contrato | cumplimiento
+no me quieren pagar porque iba tomado | negado
+la aseguradora dice que estaba en mora | negado
+cuanto tiempo tengo para reclamar | prescripcion
+donde pongo la queja | defensor
+no me han pagado el siniestro | negado
+me ofrecieron 5 millones y el carro vale 20 | negado
+gracias violeta | charla
+no entiendo nada de lo que dices | charla
+me explicas más fácil | charla
+q necesito para asegurar mi moto | moto
+kiero cotizar un seguro d vida | vida
+buenas, cuanto me sale el todo riesgo de un picanto 2019 | precio
+estoy pagando mucho por el seguro del carro | auto
+ando sin seguro es muy grave? | sinseguro
+acabo de sacar carro de concesionario | auto
+me entregan el apto la otra semana que seguro tomo | hogar
+soy independiente y tengo miedo de enfermarme y no poder trabajar | incapacidad
+que pasa si me incapacitan | incapacidad
+tuve un accidente en moto y estoy en el hospital | siniestro/atropello
+me atropellaron | siniestro/atropello
+mi hermana tuvo un accidente en el carro | siniestro/choque
+el seguro me cubre si me emborracho | alcohol
+se cayó una rama encima del carro | siniestro/natural
+le pegaron al carro parqueado y se volaron | siniestro/rayon
+me clonaron la placa | placaclonada
+mi carro no aparece | siniestro/robo_carro
+el ajustador vino y no me ha dicho nada | negado
+quiero apelar la respuesta del seguro | negado
+me dieron un cheque muy bajito | negado
+no entiendo el deducible | deducible
+que es eso de responsabilidad civil | rc
+tengo hipoteca necesito otro seguro | hogar
+se inundó mi negocio | siniestro/agua
+un cliente se resbaló en mi tienda | siniestro/tercero
+quiero cubrir a mis trabajadores | empresa
+contraté a una muchacha del servicio | domestica
+estoy construyendo mi casa | construccion
+que pasa con el seguro si vivo en zona de invasión | zonarriesgo
+soy venezolano puedo sacar soat | extranjero
+seguro para una moto electrica | moto
+tengo 60 años me venden seguro de vida | vidasesenta
+mi mamá está enferma quiero asegurarla | mayores
+quiero que mis hijos estudien pase lo que pase | vida
+voy a viajar embarazada | viaje
+llevo a mi perro en avión | mascota
+quiero cambiar los beneficiarios | beneficiario
+no me acuerdo si tengo seguro de vida | buscarseguro
+mi aseguradora se quebró | quiebra
+buen dia necesito asesoría para un seguro | charla
+me puede ayudar con el seguro de la camioneta de mi papá | auto
+tengo una ruta escolar qué seguro necesito | general
+manejo indrive en moto | moto
+quiero asegurar una bici de 6 millones | patineta
+me chocaron por detrás y el señor no tiene seguro | siniestro/choque
+rayé un carro ajeno en un parqueadero | siniestro/choque
+choqué contra un poste | siniestro/choque
+me explotó una llanta y me salí de la vía | siniestro/choque
+el taller me está cobrando el deducible | deducible
+ya pasaron 2 meses y no pagan | negado
+mandé los papeles y no contestan | negado
+el seguro dice que fue culpa mía | culpa
+se robaron los espejos | siniestro/robo_cosa
+se entraron a mi apartamento | siniestro/robo_casa
+el vecino de arriba me dañó el techo | siniestro/agua
+se me rompió el celular lo cubre? | aparatodanado
+se me perdió el computador del trabajo | aparatodanado
+quiero un seguro barato | charla
+cual es el mas económico | charla
+qué cubre el básico | basico
+cuánto debo asegurar de vida | vida
+gano 3 millones y tengo dos niños | charla
+no tengo hijos necesito seguro de vida? | vida
+soy soltera y vivo sola | general
+tengo diabetes me aseguran? | enfermedad
+mi esposo tuvo un infarto puede tener seguro | enfermedad
+me operan el otro mes sirve sacar prepagada ya | cirugia
+la eps no me autoriza un examen | epsfalla
+voy a sacar un crédito y me piden seguro | obliganbanco
+puedo cancelar el seguro del banco | cancelar
+tengo una panadería pequeña | empresa
+tengo 5 empleados | empresa
+me piden una póliza para firmar un contrato con la alcaldía | cumplimiento
+soy contratista de obra | cumplimiento
+quiero asegurar una finca con ganado | agro
+qué pasa si miento en la declaración | declararsalud
+me pueden subir el precio por reclamar | historial
+quiero hablar con alguien de verdad | charla
+tengo el soat vencido y me paró el tránsito | soatmulta
+necesito visa para españa? | visaviaje
+si me muero de cáncer el seguro paga? | causamuerte
+me rompieron el vidrio y sacaron el computador | vidrioroto
+la alcaldía me exige una garantía para el contrato | cumplimiento
