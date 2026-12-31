@@ -1,5 +1,5 @@
 /* La conversación en vivo. La usan el teléfono de la portada y la página de prueba: el mismo motor que atiende por WhatsApp, corriendo en el
-   navegador. Sin IA nada sale de aquí. Con IA (solo dentro de Claude, y si la persona lo permite), la voz la pone el modelo y las reglas deciden. */
+   navegador. Sin IA nada sale de aquí. Si se le conecta una IA, el modelo pone la voz y las reglas deciden. */
 (() => {
   'use strict';
   const {crea, parrafos, quieto} = window.Pagina;
@@ -9,7 +9,7 @@
     const wa = (window.CONTACTO || {}).whatsapp; // aquí no hay nadie más atendiendo: quien pide una persona sigue por WhatsApp, si ya hay número
     let estado = null, cola = [], turno = 0, ocupada = false, reloj = 0, ia = null; // ia: (texto, mas) => Promise<string|null>
     const espera = ms => new Promise(ok => setTimeout(ok, RAPIDO ? 0 : ms));
-    const abajo = n => { const alto = hilo.clientHeight, tope = n && n.offsetHeight > alto - 40 ? n.offsetTop - 14 : hilo.scrollHeight; hilo.scrollTo({top: tope, behavior: RAPIDO ? 'auto' : 'smooth'}); };
+    let alFinal = true; const abajo = n => { const largo = !!n && n.offsetHeight > hilo.clientHeight - 40; alFinal = !largo; hilo.scrollTo({top: largo ? n.offsetTop - 14 : hilo.scrollHeight, behavior: RAPIDO ? 'auto' : 'smooth'}); };
     const pon = e => { const p = hilo.querySelector('.puntea'); p ? p.before(e) : hilo.append(e); abajo(e); return e; };
     const escribiendo = si => { const p = hilo.querySelector('.puntea'); if (si && !p) { hilo.append(crea('div', {class: 'el puntea', 'aria-hidden': 'true'}, crea('i'), crea('i'), crea('i'))); abajo(); } else if (!si && p) p.remove(); rotulo(si ? 'escribiendo…' : oficio); };
     async function copia(b, texto, cuerpo) { try { await navigator.clipboard.writeText(texto); b.textContent = 'Copiado'; } catch (_) { const r = document.createRange(); r.selectNodeContents(cuerpo); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Seleccionado: cópialo'; } setTimeout(() => { b.textContent = 'Copiar'; }, 2600); }
@@ -17,7 +17,7 @@
       const cuerpo = crea('div', {class: 'cuerpo'}, parrafos(x.texto)), g = crea('div', {class: 'el' + (x.literal ? ' carta' : '')}, cuerpo);
       if (x.copia) { const b = crea('button', {type: 'button', class: 'copia', onclick: () => copia(b, x.texto, cuerpo)}, 'Copiar'); g.append(b); } return g;
     }
-    function chips(l) { if (!sugiere) return; sugiere.replaceChildren(...(l || []).map(t => crea('button', {type: 'button', onclick: () => { sugiere.replaceChildren(); decir(t, null, 0); }}, t))); sugiere.scrollLeft = 0; sugiere.hidden = !(l && l.length); }
+    function chips(l) { if (!sugiere) return; sugiere.replaceChildren(...(l || []).map(t => crea('button', {type: 'button', onclick: () => { sugiere.replaceChildren(); decir(t, null, 0); }}, t))); sugiere.scrollLeft = 0; sugiere.hidden = !(l && l.length); if (alFinal && !sugiere.hidden) abajo(); } // los botones le quitan alto al hilo: el último mensaje no debe quedar tapado
     function decir(t, imagen, ms) {
       t = String(t || '').trim(); if (!t && !imagen) return; chips([]);
       pon(crea('div', {class: 'yo'}, imagen ? crea('img', {src: imagen, alt: 'Foto que mandaste'}) : t)); if (t) cola.push(t);

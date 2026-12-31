@@ -58,7 +58,7 @@ La página funciona en GitHub Pages y no envía datos a ningún servidor: el asi
 - entrega el caso resumido a una persona del equipo, que contesta desde su propio WhatsApp;
 - guarda las conversaciones cifradas, sin el número de teléfono, y las borra cuando se lo piden.
 
-Los números y enlaces de cada canal se escriben en [`contacto.js`](contacto.js). Mientras estén vacíos, la página invita a probar el chat.
+Los números y enlaces de cada canal se escriben en [`contacto.js`](contacto.js). Mientras estén vacíos, la página invita a probar el chat y la asistente aclara que atiende sola, sin ofrecer un relevo que no existe.
 
 ## Ejecución
 
