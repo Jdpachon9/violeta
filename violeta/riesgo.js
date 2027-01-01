@@ -6,7 +6,7 @@
   const nodo = typeof require !== 'undefined', X = raiz.Texto || (nodo ? require('../motor/texto.js') : null), B = raiz.TemasSeguros1 || (nodo ? require('./temas.js') : null);
   const {TEMAS} = B, {numeros, dec} = X;
 
-  /* resultados/factores_juan.json. En las tablas, cada fila trae el límite superior del rango y lo que multiplica */
+  /* resultados/factores_explicables.json. En las tablas, cada fila trae el límite superior del rango y lo que multiplica */
   const M = {
     base: .053465, promedio: .073736,
     edad: [[20, 1.271], [25, .7594], [30, .5872], [40, .6988], [50, 1], [60, .9733], [70, .9274], [200, .977]],
