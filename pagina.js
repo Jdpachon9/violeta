@@ -37,6 +37,7 @@
   const cot = q => { const precio = num('p' + q), pc = Math.min(100, num('d' + q)) / 100, min = num('m' + q) * SM; return {precio, tuyo: d => Math.min(d, Math.max(pc * d, min)), costo: d => precio + Math.min(d, Math.max(pc * d, min))}; };
   const millones = v => `${String(Math.round(v / 1e5) / 10).replace('.', ',')}`;
   $('#smmlv').textContent = `SMMLV: salario mínimo mensual legal vigente. En ${cifra.ano} es de ${pesos(SM)}.`;
+  $('.cotizaciones').onsubmit = e => e.preventDefault(); // las cifras se calculan aquí mismo, al escribirlas
   function dibuja() {
     const A = cot('a'), B = cot('b'), d = +dano.value, W = lienzo.clientWidth || 640, H = Math.max(270, Math.min(380, W * .56)), ml = 46, mr = 12, mt = 34, mb = 38, techo = Math.max(A.costo(MAX), B.costo(MAX), 1e6) * 1.1, paso = [1e6, 2e6, 5e6, 1e7, 2e7, 5e7].find(p => techo / p <= 6) || 1e8;
     const x = v => ml + (W - ml - mr) * v / MAX, y = v => H - mb - (H - mt - mb) * v / techo, ruta = q => Array.from({length: 121}, (_, i) => `${i ? 'L' : 'M'}${x(MAX * i / 120).toFixed(1)} ${y(q.costo(MAX * i / 120)).toFixed(1)}`).join('');

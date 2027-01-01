@@ -4,10 +4,14 @@
 <meta charset="utf-8">
 <title>Política de datos de Violeta</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Política de seguridad. El navegador solo acepta programas de este sitio, escritos en archivos .js y nunca dentro del HTML, y
+     solo carga o envía datos a las direcciones de la lista. Para usar un recurso de otra dirección, primero se agrega aquí. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Qué datos recibe Violeta, para qué los usa, cuánto tiempo los conserva y cómo eliminarlos.">
 <meta name="theme-color" content="#2a1238">
-<link rel="icon" href="imagenes/icono.svg?v=fa09e90b" type="image/svg+xml">
-<link rel="stylesheet" href="estilo.css?v=fa09e90b">
+<link rel="icon" href="imagenes/icono.svg?v=20270101" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css?v=20270101">
 </head>
 <body>
 <header class="cinta"><div class="barra"><a class="logo" href="./" aria-label="Violeta, inicio">Violeta</a><a class="boton boton--claro" data-chat href="probar/">Consultar</a></div></header>
@@ -54,7 +58,7 @@
   <p>Si esta política cambia, la nueva versión se publica aquí con su fecha.</p>
 </main>
 <footer class="pie"><div class="ancho"><p>Violeta orienta y explica. No es una aseguradora ni una intermediaria de seguros. Las condiciones de cada seguro son las que establece su póliza.</p><p><a href="./">Volver a la página de Violeta</a></p></div></footer>
-<script src="contacto.js?v=fa09e90b"></script><script src="base.js?v=fa09e90b"></script>
-<script>{Pagina.contacto(); const c = (window.CONTACTO || {}).correo, s = document.querySelector('[data-correo]'); if (c) { s.hidden = false; const a = s.querySelector('a'); a.href = 'mailto:' + c; a.textContent = c; }}</script>
+<script src="marco.js?v=20270101"></script><script src="contacto.js?v=20270101"></script><script src="base.js?v=20270101"></script>
+<script src="privacidad.js?v=20270101"></script>
 </body>
 </html>
